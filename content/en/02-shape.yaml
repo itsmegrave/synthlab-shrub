@@ -43,7 +43,7 @@ pages:
   - tip:
       title: IT'S REALLY SERUM
       body: >-
-        SHRUB is made by the same person who made **Serum**, a synth that's on loads of hit records.
+        SHRUB is made by Steve Duda, who made **Serum**, a synth used by lots of producers.
         What you learn here works on the big computer version too.
 
 - title: The oscillators
@@ -95,6 +95,11 @@ pages:
         - turn: "[knob:KNOB 1] [scr:CUTOFF]: low = dark and muffled, high = bright."
         - turn: "[knob:KNOB 2] [scr:RES]: makes the cutoff point squeal. Careful, it gets loud!"
         - turn: "[knob:KNOB 3] [scr:DRIVE] adds grit. [knob:KNOB 4] [scr:MIX] blends filtered and dry sound."
+  - oops:
+      title: THE FILTER DOES NOTHING?
+      body: >-
+        Nothing goes through it yet. That's how an INIT sound starts. Turn [knob:SELECT] to page 3 and
+        switch [knob:KNOB 1] [scr:A] on: now OSC A goes through the filter.
   - cols:
       left:
       - h3: Page 2
@@ -115,7 +120,7 @@ pages:
       - tip:
           title: QUICK ACCESS
           body: >-
-            You don't need to dig: [scr:CUTOFF] and [scr:RES] are always on HOME's knobs 1 and 2.
+            You don't need to dig: [scr:CUTOFF] and [scr:RES] are on HOME's knobs 1 and 2 (unless HOME is showing the macros).
 
 - title: Envelopes
   lead: >-

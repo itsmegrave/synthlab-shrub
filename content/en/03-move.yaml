@@ -45,6 +45,7 @@ pages:
       body: >-
         Page 5 is [scr:DRAW]. Hold [btn:LFO] and press [btn:OCT+] to add a point, [btn:OCT-] to
         remove one. [scr:X] and [scr:Y] move it, [scr:CURVE] bends the line. Up to 17 points!
+        Careful: turning [scr:SKEW], [scr:START], [scr:PEAK] or [scr:END] afterwards wipes the drawing, so save first.
 
 - title: The matrix
   lead: >-
@@ -80,7 +81,7 @@ pages:
       ratio: w55
       left:
       - steps:
-        - tap: "[btn:HOME]. Then press [btn:HOME] **again**: the knobs become [scr:MACRO 1] to [scr:MACRO 4]."
+        - tap: "Press [btn:HOME] until the knobs say [scr:MACRO 1] to [scr:MACRO 4]. Each press swaps the view."
         - turn: "Turn one. For a moment the screen shows what it moves, like [scr:M1: CUTOFF]."
         - look: "[scr:M3: -] means that macro isn't connected to anything yet."
       - h3: Connect a macro
@@ -116,7 +117,7 @@ pages:
   - table:
       style: mini
       rows:
-      - ["[scr:DISTORTION]", "crunch and grit: 15 modes from TUBE to SINE FOLD"]
+      - ["[scr:DISTORTION]", "crunch and grit: 15 modes, like TUBE, HARD CLIP and SINE FOLD"]
       - ["[scr:CHORUS]", "wide and shimmery, like lots of players"]
       - ["[scr:DELAY]", "echoes: NORMAL, PING-PONG (left-right) or TAP"]
       - ["[scr:REVERB]", "space: a PLATE or a big HALL"]
@@ -127,7 +128,7 @@ pages:
       - ["[scr:EQ] [scr:FX FILTER]", "shape the tone at the end"]
   - tip:
       title: SAME KNOB, LAST KNOB
-      body: "On every effect page, [knob:KNOB 4] is usually [scr:MIX]: how much of the effect you hear."
+      body: "Most effects have a [scr:MIX] knob (often [knob:KNOB 4]): how much of the effect you hear."
 
 - title: Effects up close
   lead: Every effect has its own page with a picture. Press [btn:FX] again and again to visit them.

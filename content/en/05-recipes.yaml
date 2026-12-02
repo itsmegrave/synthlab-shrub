@@ -22,9 +22,22 @@ pages:
         - turn: "[knob:PRESETS] until the screen shows slot **101** or higher, named [scr:INIT]."
         - press: Play a key. That buzzy sound is a **saw wave**. Everything starts here.
         - say: Follow the recipe. Turn knobs **slowly** for small steps, fast for big jumps.
-        - tap: "[btn:SAVE] when you like it, so the INIT slot stays free for the next recipe."
+        - tap: "[btn:SAVE] when you like it, into the slot it's in. Next recipe, start from the next INIT slot."
       right:
       - panel: {marks: ["1 PRESETS turn", "2 W5 press", "4 SAVE tap"], view: top}
+  - cards:
+    - title: INIT's effects
+      body: >-
+        The rack already holds [scr:DISTORTION], [scr:CHORUS], [scr:DELAY], [scr:COMPRESSOR] and
+        [scr:REVERB] in slots 1 to 5, all off. Slots 6 and 7 are empty.
+    - title: INIT's filter
+      body: >-
+        Nothing goes through it yet. Recipes that use [scr:CUTOFF] switch [scr:A] on first
+        (FILTER, page 3, [knob:KNOB 1]).
+    - title: The tempo
+      body: >-
+        Press [btn:GLO] twice for GLOBAL. [scr:TEMPO] is on its PLAY page. Set it to the
+        recipe's number.
   - tip:
       title: THE NUMBERS ARE A START
       body: >-
@@ -47,8 +60,8 @@ pages:
         - tap: "[btn:EDIT]: you're on [scr:OSC A]. Turn [knob:SELECT] to page 2."
         - turn: "[knob:KNOB 1] [scr:VOICES] to **7**."
         - turn: "[knob:KNOB 2] [scr:DETUNE] to about **25%**. [knob:KNOB 4] [scr:WIDTH] all the way up."
-        - tap: "[btn:FX]. [knob:KNOB 1] slot **1**, [knob:KNOB 2] [scr:CHORUS], [knob:KNOB 4] on."
-        - turn: "[knob:KNOB 1] slot **2** → [scr:DELAY], on. Slot **3** → [scr:REVERB], on."
+        - tap: "[btn:FX]. [knob:KNOB 1] to slot **2** ([scr:CHORUS]), [knob:KNOB 4] on."
+        - turn: "Slot **3** ([scr:DELAY]) on. Slot **5** ([scr:REVERB]) on."
         - tap: "[btn:FX] until the [scr:REVERB] page. [knob:ALGORITHM] to [scr:HALL]."
       right:
       - screen: {img: wavetables-in-3d, width: 100%, caption: "OSC A. Turn WT POS later to change the wave."}
@@ -75,11 +88,11 @@ pages:
       left:
       - steps:
         - tap: "[btn:EDIT] ([scr:OSC A]). [knob:SELECT] to page 3. [knob:KNOB 1] [scr:OCT] to **−1**."
-        - tap: "[btn:EDIT] three more times to reach [scr:FILTER]. [knob:ALGORITHM] to a low-pass type, like [scr:MG LADDER]."
+        - tap: "[btn:EDIT] three more times to reach [scr:FILTER]. [knob:SELECT] to page 3, [knob:KNOB 1] [scr:A] on. Back to page 1, [knob:ALGORITHM] to [scr:MG LADDER]."
         - turn: "[knob:KNOB 1] [scr:CUTOFF] to about **25%**. [knob:KNOB 2] [scr:RES] to about **40%**."
         - tap: "[btn:LFO] ([scr:LFO 1]). [knob:SELECT] to page 2, [knob:KNOB 1] [scr:BPM] on."
         - turn: "Back on page 1: [knob:KNOB 1] [scr:RATE] to [scr:1/8], [knob:KNOB 3] [scr:DEST] to [scr:CUTOFF], [knob:KNOB 4] [scr:AMOUNT] to about **50%**."
-        - tap: "[btn:FX]: put [scr:DISTORTION] in slot **1**, on."
+        - tap: "[btn:FX]: slot **1** ([scr:DISTORTION]) on."
       right:
       - screen: {img: lfos, width: 100%, caption: "The LFO's shape is the wobble's shape."}
   - cols:
@@ -105,10 +118,10 @@ pages:
       left:
       - steps:
         - tap: "[btn:ENV] ([scr:ENV 1]): [scr:ATTACK] **0**, [scr:DECAY] about **300 ms**, [scr:SUSTAIN] all the way down, [scr:RELEASE] about **300 ms**."
-        - tap: "[btn:EDIT] until [scr:FILTER]. A low-pass type, [scr:CUTOFF] about **20%**."
-        - turn: "[knob:SELECT] to page 2. [knob:KNOB 3] [scr:ENV 2] to about **60%**."
+        - tap: "[btn:EDIT] until [scr:FILTER]. Page 3: [scr:A] on. Page 1: [scr:LP 24], [scr:CUTOFF] about **20%**."
+        - turn: "Page 2: [knob:KNOB 3] [scr:ENV 2] to about **60%**."
         - tap: "[btn:ENV] twice ([scr:ENV 2]): [scr:ATTACK] **0**, [scr:DECAY] about **200 ms**, [scr:SUSTAIN] down."
-        - tap: "[btn:FX]: [scr:DELAY] on. On its page, [knob:ALGORITHM] to [scr:PING-PONG]."
+        - tap: "[btn:FX]: slot **3** ([scr:DELAY]) on. Press [btn:FX] until the DELAY page, [knob:ALGORITHM] to [scr:PING-PONG]."
       right:
       - screen: {img: serum-envelopes, width: 100%, caption: "An envelope page. For a pluck, the shape is a quick spike."}
   - cols:
@@ -135,7 +148,7 @@ pages:
         - turn: "Page 2: [scr:VOICES] **4**, [scr:DETUNE] about **15%**."
         - tap: "[btn:ENV] ([scr:ENV 1]): [scr:ATTACK] about **1.5 s**, [scr:SUSTAIN] all the way up, [scr:RELEASE] about **2 s**."
         - tap: "[btn:LFO]: [scr:RATE] slow, [scr:DEST] [scr:A WT POS], [scr:AMOUNT] about **30%**."
-        - tap: "[btn:FX]: [scr:CHORUS] and [scr:REVERB] on. Reverb in [scr:HALL], [scr:MIX] about **50%**."
+        - tap: "[btn:FX]: slot **2** ([scr:CHORUS]) and slot **5** ([scr:REVERB]) on. On the REVERB page: [scr:HALL], [scr:MIX] about **50%**."
       right:
       - screen: {img: chorus, width: 100%, caption: "The CHORUS makes it wide and soft."}
   - cols:
@@ -159,9 +172,9 @@ pages:
       left:
       - steps:
         - tap: "[btn:GLO] ([scr:VOICING]): [scr:MONO] on, [scr:LEGATO] on, [scr:GLIDE] about **20%**."
-        - tap: "[btn:EDIT] until [scr:FILTER]. [knob:ALGORITHM] to [scr:ACID LADDER]. [scr:CUTOFF] about **25%**, [scr:RES] about **70%**."
+        - tap: "[btn:EDIT] until [scr:FILTER]. Page 3: [scr:A] on. Page 1: [knob:ALGORITHM] to [scr:ACID LADDER], [scr:CUTOFF] about **25%**, [scr:RES] about **70%**."
         - turn: "Page 2: [scr:ENV 2] about **50%**. Then [btn:ENV] twice: ENV 2 [scr:DECAY] about **250 ms**, [scr:SUSTAIN] down."
-        - tap: "[btn:FX]: [scr:DISTORTION] on, [knob:ALGORITHM] to [scr:TUBE]."
+        - tap: "[btn:FX]: slot **1** ([scr:DISTORTION]) on. Press [btn:FX] again for its page, [knob:ALGORITHM] to [scr:TUBE]."
         - say: Step-input a 1/16 line (see *Notes, step by step*), then press [btn:PLAY] and twist [scr:CUTOFF] and [scr:RES] on HOME.
       right:
       - screen: {img: serum-2-filters, width: 100%, caption: "A ladder filter. RES makes the squelch."}
@@ -185,13 +198,13 @@ pages:
       ratio: w60
       left:
       - steps:
-        - tap: "[btn:EDIT] ([scr:OSC A]), page 2: [scr:VOICES] **5**, [scr:DETUNE] about **20%**."
+        - tap: "[btn:EDIT] ([scr:OSC A]), page 2: [scr:VOICES] **3**, [scr:DETUNE] about **20%**. (Four-note chords × 3 voices still fit.)"
         - tap: "[btn:SCL]: [scr:KEY] [scr:C], [scr:SCALE] [scr:Minor], [scr:CHORD] [scr:7TH]."
-        - tap: "[btn:FX]: slot **1** → [scr:PUMP], on. Slot **2** → [scr:REVERB], on."
+        - tap: "[btn:FX]: slot **5** ([scr:REVERB]) on. Slot **6** (empty): [knob:KNOB 2] to [scr:PUMP], on."
         - tap: "[btn:FX] until the [scr:PUMP] page: [scr:RATE] [scr:1/4], [scr:DEPTH] about **80%**."
         - press: Hold [w:5], then [w:10], then [w:8], then [w:9]. Pump!
       right:
-      - screen: {img: reverb, width: 100%, caption: "Reverb after PUMP: the space pumps too."}
+      - screen: {img: reverb, width: 100%, caption: "PUMP comes after REVERB, so the space pumps too."}
   - cols:
       left:
       - tip:
@@ -212,7 +225,7 @@ pages:
       ratio: w60
       left:
       - steps:
-        - turn: "[knob:ALGORITHM] on HOME until the category says [scr:PLUCK]."
+        - turn: "[btn:HOME], then [knob:ALGORITHM] until the category says [scr:PLUCK]."
         - tap: "[btn:SCL]: a [scr:KEY], [scr:Minor], [scr:CHORD] [scr:TRIAD]."
         - tap: "[btn:ARP], then [btn:ARP] again to switch it on."
         - turn: "[knob:ALGORITHM] to [scr:UP/DOWN]. [scr:RATE] [scr:1/16], [scr:OCTAVES] **2**, [scr:GATE] about **50%**."
@@ -223,7 +236,7 @@ pages:
       left:
       - tip:
           title: LEVEL UP
-          body: Hold [btn:SEQ] and press [btn:SCL], then press keys to move the pattern around. One finger, whole song!
+          body: With LATCH on, press another white key and the arp jumps to that chord. One finger, whole song!
       right:
       - mission:
           title: Arp

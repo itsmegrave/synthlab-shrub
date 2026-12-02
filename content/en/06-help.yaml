@@ -8,13 +8,13 @@ pages:
       style: help
       rows:
       - ["I'm lost in some page", "Press [btn:HOME]. You're back on your sound. Always works."]
-      - ["No sound at all", "Turn up [knob:MASTER]. Check the preset's [scr:LEVEL] (press [btn:GLO] twice for GLOBAL). Headphones plugged in?"]
+      - ["No sound at all", "Turn up [knob:MASTER]. Check the preset's [scr:LEVEL] and [scr:USB LEVEL] ([scr:SPK OFF] silences the speaker) on GLOBAL (press [btn:GLO] twice). Headphones plugged in?"]
       - ["It says [scr:EDITED] [scr:TURN AGAIN]", "You changed the sound. Press [btn:SAVE] to keep it, or wait and turn [knob:PRESETS] again to move on."]
       - ["Notes keep ringing", "The latch is on (both OCT buttons lit). Press [btn:OCT-] and [btn:OCT+] together."]
       - ["Something moves by itself", "The [btn:SEQ] light is on: there are lanes. Look on the SEQ page, or an LFO's [scr:DEST]."]
-      - ["Every key plays a chord", "Chord mode is on: [btn:SCL], [knob:KNOB 3] [scr:CHORD] to [scr:OFF]."]
+      - ["Every key plays a chord", "Chord mode is on: [btn:SCL], [knob:KNOB 3] [scr:CHORD] to [scr:OFF]. With [scr:ARP+SCALE] on [scr:GLOBAL] it stays on in every preset."]
       - ["My notes come out different", "A scale is on: [btn:SCL], [knob:KNOB 1] [scr:KEY] to [scr:--]."]
-      - ["The arp won't stop", "[btn:ARP], then [btn:ARP] again to switch it off. Or [scr:LATCH] is on."]
+      - ["The arp won't stop", "[btn:ARP], then [btn:ARP] again to switch it off. Or [scr:LATCH] is on. With [scr:ARP+SCALE] on [scr:GLOBAL] the arp follows you into every preset."]
       - ["My chord drops notes", "Big unison sounds play fewer notes at once. Turn [scr:VOICES] down on the oscillators."]
       - ["It says [scr:SAVED, NO LANES]", "The sequence was too big to fit in the slot. The sound is saved, the lanes aren't. Make the sequences shorter."]
       - ["[scr:BAT LOW] at the top", "The battery is under 30%. Charge it with the USB-C cable."]
@@ -52,8 +52,8 @@ pages:
           - ["Only keys, OCT and PRESETS work", "Child lock. Hold HOME while switching on to turn it off (or on)."]
       - h3: Child lock
       - p: >-
-          Hold **HOME** while switching on: only the keys, OCT−, OCT+, PRESETS and the volume work,
-          and the volume can't go above where it was set. Do it again to unlock.
+          Hold **HOME** while switching on (again to unlock): only the keys, OCT, PRESETS and the volume
+          work, capped where it was set. It survives switching off. Save first: PRESETS drops unsaved edits.
       - h3: Version
       - p: Press GLO twice, then turn SELECT to the INFO page. This book was written for SHRUB 1.52.
   - note: >-
@@ -111,7 +111,7 @@ pages:
 - title: "Cheat sheet: keys and words"
   blocks:
   - h3: Chord mode (SCL → CHORD)
-  - panel: {view: keys, key_numbers: true, key_text: black-numbers, black_labels: {B1: ROOT, B2: 3RD, B3: TRIAD, B4: 7TH, B5: 9TH, B6: SUS2, B7: SUS4, B8: 6TH, B9: POWER, B10: OPEN, B11: OCT}}
+  - panel: {view: keys, key_numbers: true, key_text: black-numbers, black_labels: {B1: ROOT, B2: 3RD, B3: TRIAD, B4: 7TH, B5: 9TH, B6: SUS2, B7: SUS4, B8: 6TH, B9: POWER, B10: OPEN, B11: OCTAVE}}
   - note: White keys play the scale's chords ([w:5] and [w:12] = the key's home chord). Black keys pick the chord type.
   - h3: Synth words
   - table:

@@ -110,7 +110,7 @@ pages:
 
 - title: "The big secret: press again, or hold"
   lead: >-
-    Every section button has more than one page. **Press it again** to go further. **Hold** some of
+    Most section buttons have more than one page. **Press it again** to go further. **Hold** some of
     them for a surprise.
   blocks:
   - cols:
@@ -132,7 +132,7 @@ pages:
             **Hold** [btn:HOME] for a second: the sound becomes a favourite.
 
             **Hold** [btn:GLO] for a second: a glowing **shrub** grows on the screen and dances to
-            your music. Any button brings you back.
+            your music. Any button except PLAY, REC and the OCT buttons brings you back.
   - h3: "Try it: walk through EDIT"
   - cols:
       ratio: w55

@@ -52,9 +52,9 @@ pages:
         - press: >-
             Press [w:5]. A whole chord! [w:5] and [w:12] play the key's home chord. The other white
             keys play the other chords of the scale.
-        - press: "Hold a **black key** to change the chord's flavour while you play the white keys."
+        - press: "Press a **black key** to pick the chord's flavour. Its key lights up."
       right:
-      - panel: {view: keys, key_numbers: true, key_text: black-numbers, black_labels: {B1: ROOT, B2: 3RD, B3: TRIAD, B4: 7TH, B5: 9TH, B6: SUS2, B7: SUS4, B8: 6TH, B9: POWER, B10: OPEN, B11: OCT}}
+      - panel: {view: keys, key_numbers: true, key_text: black-numbers, black_labels: {B1: ROOT, B2: 3RD, B3: TRIAD, B4: 7TH, B5: 9TH, B6: SUS2, B7: SUS4, B8: 6TH, B9: POWER, B10: OPEN, B11: OCTAVE}}
       - p: "Labels above the black keys = the chord each one picks."
   - cards:
     - title: TRIAD
@@ -131,7 +131,7 @@ pages:
       ratio: w55
       left:
       - steps:
-        - tap: "Stop with [btn:PLAY]. Hold [btn:SEQ] and press [btn:REC]. The page says [scr:STEP]."
+        - tap: "If it's playing, stop it with [btn:PLAY]. Set the lane's length first ([knob:ALGORITHM] on the SEQ page). Then hold [btn:SEQ] and press [btn:REC]: the page says [scr:STEP]."
         - turn: "[knob:KNOB 2] [scr:STEP]: how long each step is. [scr:1/16] for a fast line."
         - press: Press a key. The note goes in and the cursor moves on.
         - turn: "[knob:KNOB 1] [scr:CURSOR] forward for a **rest** (a gap)."
@@ -149,8 +149,8 @@ pages:
       - tip:
           title: TRANSPOSE WITH ONE FINGER
           body: >-
-            Hold [btn:SEQ] and press [btn:SCL]. Now the keys move the whole sequence up or down. The
-            middle F ([w:8]) puts it back. Play a chord progression under your pattern!
+            Hold [btn:SEQ] and press [btn:SCL]. Now the keys move the sequence's notes up or down. The
+            middle F ([w:8]) puts them back. Turn [knob:ALGORITHM] to keep the change for good.
       right:
       - mission:
           title: Sequencer
