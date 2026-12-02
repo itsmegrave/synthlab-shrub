@@ -1,0 +1,130 @@
+part: 6
+pages:
+
+- title: HELP! Fix-it page
+  lead: Something weird happening? Find it here.
+  blocks:
+  - table:
+      style: help
+      rows:
+      - ["I'm lost in some page", "Press [btn:HOME]. You're back on your sound. Always works."]
+      - ["No sound at all", "Turn up [knob:MASTER]. Check the preset's [scr:LEVEL] (press [btn:GLO] twice for GLOBAL). Headphones plugged in?"]
+      - ["It says [scr:EDITED] [scr:TURN AGAIN]", "You changed the sound. Press [btn:SAVE] to keep it, or wait and turn [knob:PRESETS] again to move on."]
+      - ["Notes keep ringing", "The latch is on (both OCT buttons lit). Press [btn:OCT-] and [btn:OCT+] together."]
+      - ["Something moves by itself", "The [btn:SEQ] light is on: there are lanes. Look on the SEQ page, or an LFO's [scr:DEST]."]
+      - ["Every key plays a chord", "Chord mode is on: [btn:SCL], [knob:KNOB 3] [scr:CHORD] to [scr:OFF]."]
+      - ["My notes come out different", "A scale is on: [btn:SCL], [knob:KNOB 1] [scr:KEY] to [scr:--]."]
+      - ["The arp won't stop", "[btn:ARP], then [btn:ARP] again to switch it off. Or [scr:LATCH] is on."]
+      - ["My chord drops notes", "Big unison sounds play fewer notes at once. Turn [scr:VOICES] down on the oscillators."]
+      - ["It says [scr:SAVED, NO LANES]", "The sequence was too big to fit in the slot. The sound is saved, the lanes aren't. Make the sequences shorter."]
+      - ["[scr:BAT LOW] at the top", "The battery is under 30%. Charge it with the USB-C cable."]
+      - ["Buttons or knobs do nothing", "Maybe the child lock is on. Get a grown-up and show them the next page."]
+
+- title: For grown-ups
+  lead: >-
+    A few things a parent might need. The full reference is the SHRUB Operation Guide at
+    shrub.audio/guide.
+  blocks:
+  - cols:
+      left:
+      - h3: Install, update, go back
+      - p: >-
+          Install or update from **shrub.audio/editor/install** in Chrome or Edge (they have Web MIDI),
+          with the FM-1 on USB. User presets and wavetables survive updates. To go back, run
+          M-VAVE's own updater with their firmware: SHRUB never touches the boot code.
+      - h3: The editor
+      - url: shrub.audio/editor
+      - p: >-
+          Every parameter on one screen. It plays SHRUB in the browser with no FM-1, or edits a
+          connected FM-1 live (**Connect FM-1**). **LIBRARY → Bank** saves all 128 slots, wavetables
+          and the MIDI map to one .shrubbank file: a good backup.
+      - h3: Recording
+      - p: >-
+          USB carries SHRUB's audio to the computer. **USB LEVEL** (GLOBAL → PORTS) can silence the
+          speaker while you monitor from the computer.
+      right:
+      - h3: Rescue
+      - table:
+          rows:
+          - ["Won't start or dark screen", "Connect USB, hold OCT− and OCT+ while switching on, keep holding until it says USB RECOVERY. Then run the installer again."]
+          - ["Install stopped half-way", "Run the installer again; it resumes."]
+          - ["Installer can't find it", "Close other music software and other editor tabs. Try another cable or port."]
+          - ["Only keys, OCT and PRESETS work", "Child lock. Hold HOME while switching on to turn it off (or on)."]
+      - h3: Child lock
+      - p: >-
+          Hold **HOME** while switching on: only the keys, OCT−, OCT+, PRESETS and the volume work,
+          and the volume can't go above where it was set. Do it again to unlock.
+      - h3: Version
+      - p: Press GLO twice, then turn SELECT to the INFO page. This book was written for SHRUB 1.52.
+  - note: >-
+      SHRUB is free firmware by Steve Duda, © 2026 Xfer Inc. All rights reserved. Serum is a trademark
+      of Xfer Records. M-VAVE and FM-1 are trademarks of their owners. Screen images are from
+      shrub.audio. This book is not made or endorsed by Xfer or M-VAVE.
+
+- title: Cheat sheet
+  blocks:
+  - cols:
+      left:
+      - h3: Section buttons
+      - table:
+          style: cs
+          rows:
+          - ["[btn:HOME]", "your sound (again: macros)"]
+          - ["[btn:EDIT]", "OSC A → OSC B → SUB → FILTER"]
+          - ["[btn:ENV]", "ENV 1 → 2 → 3 → MATRIX"]
+          - ["[btn:LFO]", "LFO 1 → 2 → 3 → 4 → CHAOS → MATRIX"]
+          - ["[btn:FX]", "FX RACK → each effect"]
+          - ["[btn:GLO]", "VOICING → GLOBAL"]
+          - ["[btn:SCL]", "SCALE (key, scale, chord)"]
+          - ["[btn:ARP]", "the arp (again: on / off)"]
+          - ["[btn:SEQ]", "the sequencer's lanes"]
+          - ["[btn:SAVE]", "save page (again: save)"]
+      - h3: Knobs
+      - table:
+          style: cs
+          rows:
+          - ["[knob:PRESETS]", "browse sounds"]
+          - ["[knob:SELECT]", "turn pages"]
+          - ["[knob:ALGORITHM]", "type: wave, filter, mode"]
+          - ["[knob:KNOB 1]–[knob:KNOB 4]", "what the screen says"]
+          - ["[knob:MASTER]", "volume"]
+      right:
+      - h3: Hold, press twice and combos
+      - table:
+          style: cs
+          rows:
+          - ["hold [btn:HOME]", "favourite on / off"]
+          - ["hold [btn:GLO]", "the shrub!"]
+          - ["[btn:OCT-] + [btn:OCT+]", "latch on / off"]
+          - ["[btn:REC]", "record into lanes (from stop: count-in)"]
+          - ["[btn:PLAY]", "start / stop"]
+          - ["[btn:SEQ] + [btn:REC]", "step input (stopped)"]
+          - ["[btn:SEQ] + key", "pick sequence 1–27"]
+          - ["[btn:SEQ] + [btn:OCT-]", "delete a point"]
+          - ["[btn:SEQ] + [btn:OCT+]", "clear the lane"]
+          - ["[btn:SEQ] + [btn:SCL]", "transpose with the keys"]
+          - ["[btn:SEQ] twice fast", "keys pick sequences"]
+          - ["[btn:LFO] + [btn:OCT+] / [btn:OCT-]", "add / delete a drawn point"]
+          - ["[knob:ALGORITHM] on HOME", "next category"]
+          - ["[knob:PRESETS] twice", "leave an edited sound"]
+
+- title: "Cheat sheet: keys and words"
+  blocks:
+  - h3: Chord mode (SCL → CHORD)
+  - panel: {view: keys, key_numbers: true, key_text: black-numbers, black_labels: {B1: ROOT, B2: 3RD, B3: TRIAD, B4: 7TH, B5: 9TH, B6: SUS2, B7: SUS4, B8: 6TH, B9: POWER, B10: OPEN, B11: OCT}}
+  - note: White keys play the scale's chords ([w:5] and [w:12] = the key's home chord). Black keys pick the chord type.
+  - h3: Synth words
+  - table:
+      style: mini
+      rows:
+      - ["**Oscillator**", "makes the raw sound"]
+      - ["**Wavetable**", "a stack of waves; WT POS picks one"]
+      - ["**Unison**", "VOICES: many detuned copies, a fat sound"]
+      - ["**Filter**", "cuts sound away: CUTOFF dark ↔ bright"]
+      - ["**Resonance**", "RES: a squeal at the cutoff"]
+      - ["**Envelope**", "ATTACK, DECAY, SUSTAIN, RELEASE: a note's shape in time"]
+      - ["**LFO**", "a slow wave that moves a knob for you"]
+      - ["**Matrix**", "16 slots: source → destination × amount"]
+      - ["**Macro**", "one knob of yours that turns many"]
+      - ["**Arp**", "plays held notes one by one"]
+      - ["**Lane**", "a recorded knob move or note line in the sequencer"]

@@ -1,0 +1,186 @@
+part: 2
+pages:
+
+- layout: opener
+  title: Shape<br>a sound
+  sub: Waves, filters and envelopes. Build any sound you can imagine.
+  learn:
+  - See how a synth makes sound
+  - Pick waves and make them fat
+  - Make it dark or bright with the filter
+  - Shape how a note starts and stops
+  - Save your own sound
+
+- title: How SHRUB makes sound
+  lead: >-
+    A synth is like a little factory. Sound starts in the **oscillators**, gets shaped, then
+    gets effects on top. Each stop has its own button.
+  blocks:
+  - cards:
+    - title: "1 · OSC A + OSC B"
+      body: >-
+        Two **oscillators** make the raw sound from a **wavetable**: a stack of waves. Which wave
+        plays is [scr:WT POS]. Button: [btn:EDIT].
+    - title: "2 · SUB + NOISE"
+      body: >-
+        A **sub** adds a deep, simple wave under everything. **Noise** adds hiss, rumble or crunch.
+        Press [btn:EDIT] again to reach them.
+    - title: "3 · FILTER"
+      body: >-
+        The **filter** cuts some of the sound away: dark and muffled, or thin and bright.
+        Keep pressing [btn:EDIT] to reach it.
+    - title: "4 · ENV 1"
+      body: >-
+        The **envelope** decides how each note starts and stops: a slow swell or a quick pluck.
+        Button: [btn:ENV].
+    - title: "5 · FX"
+      body: >-
+        **Effects** go on last: distortion, chorus, delay, reverb and more. Button: [btn:FX].
+    - title: "+ MOVEMENT"
+      body: >-
+        **LFOs**, **envelopes** and **macros** turn knobs for you, so the sound moves.
+        Buttons: [btn:LFO], [btn:ENV], [btn:HOME]. That's Part 3.
+  - tip:
+      title: IT'S REALLY SERUM
+      body: >-
+        SHRUB is made by the same person who made **Serum**, a synth that's on loads of hit records.
+        What you learn here works on the big computer version too.
+
+- title: The oscillators
+  lead: Two wavetable oscillators, OSC A and OSC B. This is where every sound starts.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: wavetables-in-3d, width: 62mm, caption: "OSC A: the wavetable drawn in 3D, the playing wave lit up."}
+      right:
+      - steps:
+        - tap: "[btn:EDIT]. You're on [scr:OSC A]."
+        - turn: "[knob:ALGORITHM] picks the **wavetable**. There are 72 built in. Its name pops up big."
+        - turn: "[knob:KNOB 1] [scr:WT POS] slides through the waves in the table. Turn it while you play: whoosh!"
+        - turn: "[knob:KNOB 2] [scr:WARP] and [knob:KNOB 3] [scr:AMOUNT] bend the wave. Try [scr:SYNC] or [scr:BEND+]."
+        - turn: "[knob:KNOB 4] [scr:LEVEL] is how loud this oscillator is."
+  - table:
+      style: mini
+      rows:
+      - ["**Page 1**", "[scr:WT POS] · [scr:WARP] · [scr:AMOUNT] · [scr:LEVEL]"]
+      - ["**Page 2**", "[scr:VOICES] (1–8) · [scr:DETUNE] · [scr:BLEND] · [scr:WIDTH]"]
+      - ["**Page 3**", "[scr:OCT] · [scr:SEMI] · [scr:FINE] · [scr:RANGE]"]
+      - ["**Page 4**", "[scr:PAN] · [scr:PHASE] · [scr:RAND]"]
+  - cols:
+      left:
+      - tip:
+          title: MAKE IT FAT
+          body: >-
+            On page 2, turn [scr:VOICES] up to 5 or 7 and add some [scr:DETUNE]. Now there are lots of
+            slightly different copies playing at once. That's the famous **supersaw** sound.
+      right:
+      - oops:
+          title: OSC B IS SILENT?
+          body: >-
+            Some sounds only use OSC A. Press [btn:EDIT] twice to reach [scr:OSC B] and turn its
+            [scr:LEVEL] ([knob:KNOB 4]) up.
+
+- title: The filter
+  lead: The filter is the most important knob on any synth. It makes the sound darker or brighter.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: serum-2-filters, width: 62mm, caption: "FILTER: the curve shows what's let through. This one is an MG LADDER."}
+      right:
+      - steps:
+        - tap: "[btn:EDIT] four times, until the pills show [scr:FILTER]."
+        - turn: "[knob:ALGORITHM] picks one of 76 **filter types**. Low-pass ones (names starting with LP, or the MG and ACID ladders) are the classic ones."
+        - turn: "[knob:KNOB 1] [scr:CUTOFF]: low = dark and muffled, high = bright."
+        - turn: "[knob:KNOB 2] [scr:RES]: makes the cutoff point squeal. Careful, it gets loud!"
+        - turn: "[knob:KNOB 3] [scr:DRIVE] adds grit. [knob:KNOB 4] [scr:MIX] blends filtered and dry sound."
+  - cols:
+      left:
+      - h3: Page 2
+      - p: >-
+          [scr:FAT] is each type's special knob. [scr:KEY TRK] brightens higher notes.
+          [scr:ENV 2] lets envelope 2 open the filter on every note: the secret of plucks and basses.
+          [scr:STEREO] spreads the cutoff left and right.
+      - h3: Page 3
+      - p: >-
+          Switches for what goes through the filter: [scr:A], [scr:B], [scr:N] (noise) and [scr:S] (sub).
+          Leave the sub out and your bass stays solid.
+      right:
+      - tip:
+          title: ONE FILTER FOR EVERYTHING
+          body: >-
+            On SHRUB, all the notes you play share **one** filter. Single notes sound just like Serum.
+            Big chords all open and close together. Producers call this **paraphonic**.
+      - tip:
+          title: QUICK ACCESS
+          body: >-
+            You don't need to dig: [scr:CUTOFF] and [scr:RES] are always on HOME's knobs 1 and 2.
+
+- title: Envelopes
+  lead: >-
+    An envelope draws how a note goes over time: how fast it starts, how long it lasts and how
+    it fades. SHRUB has three.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: serum-envelopes, width: 62mm, caption: "ENV 1 with a long ATTACK: the note swells in over 7 seconds."}
+      right:
+      - steps:
+        - tap: "[btn:ENV]. You're on [scr:ENV 1]: the **volume** of every note."
+        - turn: "[knob:KNOB 1] [scr:ATTACK]: how long the note takes to get loud. Short = instant, long = a slow swell."
+        - turn: "[knob:KNOB 2] [scr:DECAY]: how long it takes to fall to the [scr:SUSTAIN] level."
+        - turn: "[knob:KNOB 3] [scr:SUSTAIN]: how loud it stays while you hold the key."
+        - turn: "[knob:KNOB 4] [scr:RELEASE]: how long it rings after you let go."
+  - cards:
+    - title: Pluck
+      body: ATTACK 0 · DECAY short · SUSTAIN all the way down · RELEASE short. Like a guitar string.
+    - title: Pad
+      body: ATTACK long · SUSTAIN up · RELEASE long. Like a soft cloud of sound.
+    - title: Organ
+      body: ATTACK 0 · SUSTAIN up · RELEASE 0. On while you hold, off when you let go.
+  - cols:
+      left:
+      - tip:
+          title: ENV 2 AND ENV 3
+          body: >-
+            Press [btn:ENV] again for [scr:ENV 2] and [scr:ENV 3]. They don't change the volume: they
+            move other knobs. ENV 2 is wired to the filter's [scr:ENV 2] knob.
+      right:
+      - oops:
+          title: NO SOUND AT ALL?
+          body: Check ENV 1's [scr:SUSTAIN]. If it's at the bottom and [scr:DECAY] is short, held notes vanish fast.
+
+- title: Save your sound
+  lead: Made something great? Save it into one of the FM-1's 128 slots.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: save, width: 62mm, caption: "SAVE: the slot (103), what's in it now (INIT), and the name you spell."}
+      right:
+      - steps:
+        - tap: "[btn:SAVE]. The page shows the slot, the name and what it [scr:REPLACES]."
+        - turn: "[knob:KNOB 1] [scr:SLOT] picks a slot. Slots 101 to 128 start empty ([scr:INIT])."
+        - turn: "[knob:KNOB 2] [scr:CURSOR] (or [knob:SELECT]) moves along the name. [knob:KNOB 3] [scr:LETTER] (or [knob:ALGORITHM]) picks each letter."
+        - turn: "[knob:KNOB 4] [scr:CATEGORY]: BASS, LEAD, PAD…"
+        - tap: "[btn:SAVE] **again**. It says [scr:SAVED]!"
+      - panel: {marks: ["1 SAVE tap", "2 K1 turn", "3 K2 turn", "4 K4 turn", "5 SAVE tap @640,522"], view: top, screen: save}
+  - cols:
+      left:
+      - tip:
+          title: IT REMEMBERS ANYWAY
+          body: >-
+            Switch off in the middle of something? SHRUB keeps the sound you're working on and brings
+            it back next time. But only SAVE keeps it for ever.
+      right:
+      - oops:
+          title: CHANGED YOUR MIND?
+          body: Press any other section button and you leave without saving. Nothing changed.
+  - mission:
+      title: Sound shaper
+      items:
+      - Turn PRESETS to an INIT slot (101 or above) and make it fat with VOICES and DETUNE.
+      - Make it dark with CUTOFF, then make it pluck with ENV 1.
+      - Save it with your own name.

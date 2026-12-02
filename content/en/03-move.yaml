@@ -1,0 +1,153 @@
+part: 3
+pages:
+
+- layout: opener
+  title: Movement<br>& FX
+  sub: Make sounds wobble, breathe and sparkle.
+  learn:
+  - Make knobs move by themselves with LFOs
+  - Connect anything to anything in the matrix
+  - Turn four knobs into super-knobs with macros
+  - Build an effects rack
+
+- title: LFOs
+  lead: >-
+    An **LFO** is an invisible hand that turns a knob up and down for you, over and over.
+    SHRUB has four.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: lfos, width: 62mm, caption: "LFO 2: a triangle shape, the playing position moving along it."}
+      right:
+      - steps:
+        - tap: "[btn:LFO]. You're on [scr:LFO 1]. Press again for LFO 2, 3, 4."
+        - turn: "[knob:KNOB 3] [scr:DEST]: **where** it goes. Try [scr:CUTOFF]."
+        - turn: "[knob:KNOB 4] [scr:AMOUNT]: **how much** it moves the knob."
+        - turn: "[knob:KNOB 1] [scr:RATE]: how fast. Slow = breathing, fast = wobble."
+        - turn: "[knob:KNOB 2] [scr:SKEW] moves the peak: a triangle becomes a saw or a ramp."
+      - panel: {marks: ["1 LFO tap", "2 K3 turn", "3 K4 turn", "4 K1 turn"], view: top, screen: lfos}
+  - cols:
+      left:
+      - tip:
+          title: LOCK IT TO THE BEAT
+          body: >-
+            Turn [knob:SELECT] to page 2 and set [scr:BPM] on ([knob:KNOB 1]). Now [scr:RATE] counts in
+            notes: [scr:1/4], [scr:1/8], [scr:1/16]… The wobble stays in time with the music.
+      right:
+      - tip:
+          title: ONCE OR FOREVER
+          body: >-
+            [knob:ALGORITHM] picks the mode: [scr:FREE] keeps running, [scr:RETRIG] restarts on
+            every note, [scr:ENVELOPE] runs just once per note.
+  - oops:
+      title: DRAW YOUR OWN SHAPE
+      body: >-
+        Page 5 is [scr:DRAW]. Hold [btn:LFO] and press [btn:OCT+] to add a point, [btn:OCT-] to
+        remove one. [scr:X] and [scr:Y] move it, [scr:CURVE] bends the line. Up to 17 points!
+
+- title: The matrix
+  lead: >-
+    The **matrix** is SHRUB's switchboard. Each of its 16 **slots** connects a **source** (something
+    that moves) to a **destination** (a knob).
+  blocks:
+  - steps:
+    - tap: "[btn:ENV] or [btn:LFO] until the pills show [scr:MATRIX]. It's the last part of both."
+    - turn: "[knob:KNOB 1] [scr:SLOT] picks a slot, 1 to 16."
+    - turn: "[knob:KNOB 2] [scr:SOURCE]: an LFO, an envelope, [scr:VELOCITY], [scr:MOD WHEEL], a [scr:MACRO]…"
+    - turn: "[knob:KNOB 3] [scr:DEST]: the knob it moves."
+    - turn: "[knob:KNOB 4] [scr:AMOUNT]: how much. It can go negative: then it turns the knob the other way."
+  - cards:
+    - title: ENV 2 → CUTOFF
+      body: The filter opens on every note and closes again. Classic synth bass.
+    - title: LFO 1 → A WT POS
+      body: The wave slowly changes shape. Your sound starts to move and evolve.
+    - title: MACRO 1 → CUTOFF
+      body: One knob of your own opens the filter. More on the next page.
+    - title: CHAOS 1X → anything
+      body: The **chaos** sources move like a bee that never flies the same path twice.
+  - tip:
+      title: A SHORTCUT YOU ALREADY USED
+      body: >-
+        The [scr:DEST] and [scr:AMOUNT] knobs on an LFO page are just a shortcut into the matrix.
+        SHRUB grabs a free slot for you.
+
+- title: Macros
+  lead: >-
+    Four **macro** knobs can turn lots of other knobs at once. One twist, and the whole sound changes.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - tap: "[btn:HOME]. Then press [btn:HOME] **again**: the knobs become [scr:MACRO 1] to [scr:MACRO 4]."
+        - turn: "Turn one. For a moment the screen shows what it moves, like [scr:M1: CUTOFF]."
+        - look: "[scr:M3: -] means that macro isn't connected to anything yet."
+      - h3: Connect a macro
+      - p: >-
+          Go to the [scr:MATRIX], pick an empty slot, set [scr:SOURCE] to [scr:MACRO 1] and the
+          [scr:DEST] to any knob. Do it again in another slot with another [scr:DEST]. Now MACRO 1
+          moves both!
+      right:
+      - panel: {marks: ["1 HOME tap", "2 HOME tap @640,522", "3 K1 turn"], view: top, screen: presets}
+      - tip:
+          title: MACROS EVERYWHERE
+          body: >-
+            HOME remembers which view you used last. Leave it on MACROS and every preset opens with
+            its macros under your fingers.
+
+- title: The effects rack
+  lead: >-
+    Effects go at the end of the sound. SHRUB has a **rack** with 7 slots, and you choose what
+    goes in each one.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: fx-rack, width: 62mm, caption: "FX RACK: DELAY and REVERB on, the others off."}
+      right:
+      - steps:
+        - tap: "[btn:FX]. You're on the [scr:FX RACK] list."
+        - turn: "[knob:KNOB 1] picks a [scr:SLOT]."
+        - turn: "[knob:KNOB 2] picks the effect in it: [scr:DISTORTION], [scr:CHORUS], [scr:DELAY], [scr:REVERB]…"
+        - turn: "[knob:KNOB 3] moves it up or down the rack. Order matters!"
+        - turn: "[knob:KNOB 4] switches it on or off."
+        - tap: "[btn:FX] again to visit each effect's own page and tweak it."
+  - table:
+      style: mini
+      rows:
+      - ["[scr:DISTORTION]", "crunch and grit: 15 modes from TUBE to SINE FOLD"]
+      - ["[scr:CHORUS]", "wide and shimmery, like lots of players"]
+      - ["[scr:DELAY]", "echoes: NORMAL, PING-PONG (left-right) or TAP"]
+      - ["[scr:REVERB]", "space: a PLATE or a big HALL"]
+      - ["[scr:COMPRESSOR]", "loud and punchy. Turn OTT on for the famous squashed sound"]
+      - ["[scr:PUMP]", "the volume ducks on every beat and swells back"]
+      - ["[scr:HYPER/DIM]", "makes a thin sound huge and wide"]
+      - ["[scr:FLANGER] [scr:PHASER]", "swirly, jet-plane sweeps"]
+      - ["[scr:EQ] [scr:FX FILTER]", "shape the tone at the end"]
+  - tip:
+      title: SAME KNOB, LAST KNOB
+      body: "On every effect page, [knob:KNOB 4] is usually [scr:MIX]: how much of the effect you hear."
+
+- title: Effects up close
+  lead: Every effect has its own page with a picture. Press [btn:FX] again and again to visit them.
+  blocks:
+  - cols3:
+    - - screen: {img: distortion, width: 100%, caption: "DISTORTION (HARD CLIP). DRIVE pushes it harder."}
+    - - screen: {img: delay, width: 100%, caption: "DELAY in PING-PONG: echoes bounce left and right."}
+    - - screen: {img: reverb, width: 100%, caption: "REVERB in HALL. SIZE and DECAY make the room bigger."}
+  - cols3:
+    - - screen: {img: chorus, width: 100%, caption: "CHORUS: two slowly moving copies of your sound."}
+    - - screen: {img: compressor, width: 100%, caption: "COMPRESSOR with OTT: three bands squashed and lifted."}
+    - - p: >-
+          On an effect's page, [knob:ALGORITHM] picks its **mode**, and the chips at the top show the
+          whole rack, lit when they're on. [knob:SELECT] turns to its second page.
+      - tip:
+          title: ORDER TRICK
+          body: Distortion **before** reverb sounds clean and big. Reverb **before** distortion sounds wild and messy. Try both!
+  - mission:
+      title: Effects
+      items:
+      - Build a rack with CHORUS, DELAY and REVERB on an INIT sound.
+      - Make one sound wobble with an LFO on CUTOFF.
+      - Connect MACRO 1 to two knobs and twist it.

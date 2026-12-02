@@ -1,0 +1,30 @@
+# Labels the layout uses on many pages. Translate the values, keep the keys.
+book_title: SYNTH LAB
+part_word: PART
+parts:
+  1: PART 1 · MEET SHRUB
+  2: PART 2 · SHAPE A SOUND
+  3: PART 3 · MOVEMENT & FX
+  4: PART 4 · PLAY IT
+  5: PART 5 · SOUND RECIPES
+  6: HELP!
+learn_title: IN THIS PART YOU WILL…
+actions:          # the words on the coloured dots
+  tap: TAP
+  press: PRESS
+  hold: HOLD
+  turn: TURN
+  look: LOOK
+box:              # default box titles
+  tip: PRO TIP
+  oops: OOPS!
+mission: MISSION
+level_up: LEVEL UP
+recipe_kicker: SOUND RECIPE
+grid_label: SOUND · PICK WITH
+soft: soft
+tempo: TEMPO
+kit: START
+# {kit} and {bpm} are filled in for each recipe
+howto: >-
+  **Start from** [scr:{kit}] · tempo **{bpm}** · follow the steps, then play!

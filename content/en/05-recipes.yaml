@@ -1,0 +1,257 @@
+part: 5
+pages:
+
+- layout: opener
+  title: Sound<br>recipes
+  sub: Seven sounds from famous styles, built from nothing, step by step.
+  learn:
+  - Start every recipe from an empty INIT sound
+  - Build a supersaw, a wobble bass, a pluck, a pad and an acid line
+  - Make chords pump and arps sparkle
+  - Save each one with your own name
+
+- title: How to use the recipes
+  lead: >-
+    Every recipe starts from **INIT**: Serum's plain starting sound, a single saw wave with no effects.
+    Then you add one thing at a time and listen.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - turn: "[knob:PRESETS] until the screen shows slot **101** or higher, named [scr:INIT]."
+        - press: Play a key. That buzzy sound is a **saw wave**. Everything starts here.
+        - say: Follow the recipe. Turn knobs **slowly** for small steps, fast for big jumps.
+        - tap: "[btn:SAVE] when you like it, so the INIT slot stays free for the next recipe."
+      right:
+      - panel: {marks: ["1 PRESETS turn", "2 W5 press", "4 SAVE tap"], view: top}
+  - tip:
+      title: THE NUMBERS ARE A START
+      body: >-
+        "About 30%" means turn it until it's near 30%, then trust your ears. If it sounds better
+        somewhere else, that's the right number.
+  - oops:
+      title: NO EMPTY SLOT?
+      body: >-
+        If you've filled 101–128, save over one of your old sounds, or ask a grown-up to clear some
+        slots in the editor's LIBRARY.
+
+- class: rec
+  blocks:
+  - recipe_head: {kicker: SOUND RECIPE · LEAD, title: SUPERSAW, sub: The huge trance and EDM lead., bpm: 128, kit: INIT}
+  - lead: Lots of slightly out-of-tune saws at once. It sounds like a whole wall of synths.
+  - cols:
+      ratio: w60
+      left:
+      - steps:
+        - tap: "[btn:EDIT]: you're on [scr:OSC A]. Turn [knob:SELECT] to page 2."
+        - turn: "[knob:KNOB 1] [scr:VOICES] to **7**."
+        - turn: "[knob:KNOB 2] [scr:DETUNE] to about **25%**. [knob:KNOB 4] [scr:WIDTH] all the way up."
+        - tap: "[btn:FX]. [knob:KNOB 1] slot **1**, [knob:KNOB 2] [scr:CHORUS], [knob:KNOB 4] on."
+        - turn: "[knob:KNOB 1] slot **2** → [scr:DELAY], on. Slot **3** → [scr:REVERB], on."
+        - tap: "[btn:FX] until the [scr:REVERB] page. [knob:ALGORITHM] to [scr:HALL]."
+      right:
+      - screen: {img: wavetables-in-3d, width: 100%, caption: "OSC A. Turn WT POS later to change the wave."}
+  - cols:
+      left:
+      - tip:
+          title: LEVEL UP
+          body: >-
+            Press [btn:GLO] for [scr:VOICING] and turn [scr:MONO] on and [scr:GLIDE] up a little.
+            Now notes slide into each other like a real lead player.
+      right:
+      - mission:
+          title: Supersaw
+          items:
+          - Play a melody with the [btn:SCL] scale set to Minor.
+          - Turn VOICES down to 1, then back up to 7. Hear the difference?
+
+- class: rec
+  blocks:
+  - recipe_head: {kicker: SOUND RECIPE · BASS, title: WOBBLE BASS, sub: Dubstep's famous WUB WUB., bpm: 140, kit: INIT}
+  - lead: A low, gritty bass with an LFO opening and closing the filter in time with the beat.
+  - cols:
+      ratio: w60
+      left:
+      - steps:
+        - tap: "[btn:EDIT] ([scr:OSC A]). [knob:SELECT] to page 3. [knob:KNOB 1] [scr:OCT] to **−1**."
+        - tap: "[btn:EDIT] three more times to reach [scr:FILTER]. [knob:ALGORITHM] to a low-pass type, like [scr:MG LADDER]."
+        - turn: "[knob:KNOB 1] [scr:CUTOFF] to about **25%**. [knob:KNOB 2] [scr:RES] to about **40%**."
+        - tap: "[btn:LFO] ([scr:LFO 1]). [knob:SELECT] to page 2, [knob:KNOB 1] [scr:BPM] on."
+        - turn: "Back on page 1: [knob:KNOB 1] [scr:RATE] to [scr:1/8], [knob:KNOB 3] [scr:DEST] to [scr:CUTOFF], [knob:KNOB 4] [scr:AMOUNT] to about **50%**."
+        - tap: "[btn:FX]: put [scr:DISTORTION] in slot **1**, on."
+      right:
+      - screen: {img: lfos, width: 100%, caption: "The LFO's shape is the wobble's shape."}
+  - cols:
+      left:
+      - tip:
+          title: LEVEL UP
+          body: >-
+            Change [scr:RATE] while you play: [scr:1/8], then [scr:1/16], then [scr:1/4]. Record it with
+            [btn:REC] so the wobble changes speed by itself.
+      right:
+      - mission:
+          title: Wobble
+          items:
+          - Hold one low note and let it wub for 4 bars.
+          - Try the LFO's SKEW knob for a different WUB.
+
+- class: rec
+  blocks:
+  - recipe_head: {kicker: SOUND RECIPE · PLUCK, title: PLUCK, sub: Short and bouncy. House and future bass., bpm: 124, kit: INIT}
+  - lead: The note starts bright and dies fast, like plucking a string. Two envelopes do it.
+  - cols:
+      ratio: w60
+      left:
+      - steps:
+        - tap: "[btn:ENV] ([scr:ENV 1]): [scr:ATTACK] **0**, [scr:DECAY] about **300 ms**, [scr:SUSTAIN] all the way down, [scr:RELEASE] about **300 ms**."
+        - tap: "[btn:EDIT] until [scr:FILTER]. A low-pass type, [scr:CUTOFF] about **20%**."
+        - turn: "[knob:SELECT] to page 2. [knob:KNOB 3] [scr:ENV 2] to about **60%**."
+        - tap: "[btn:ENV] twice ([scr:ENV 2]): [scr:ATTACK] **0**, [scr:DECAY] about **200 ms**, [scr:SUSTAIN] down."
+        - tap: "[btn:FX]: [scr:DELAY] on. On its page, [knob:ALGORITHM] to [scr:PING-PONG]."
+      right:
+      - screen: {img: serum-envelopes, width: 100%, caption: "An envelope page. For a pluck, the shape is a quick spike."}
+  - cols:
+      left:
+      - tip:
+          title: LEVEL UP
+          body: Turn the arp on ([btn:ARP] twice), [scr:RATE] [scr:1/16], [scr:OCTAVES] 2. Hold a chord. Sparkly!
+      right:
+      - mission:
+          title: Pluck
+          items:
+          - Make the DECAY longer and shorter. Where is it the most bouncy?
+          - Play the pluck with chord mode on.
+
+- class: rec
+  blocks:
+  - recipe_head: {kicker: SOUND RECIPE · PAD, title: DREAMY PAD, sub: A soft cloud that slowly changes., bpm: 90, kit: INIT}
+  - lead: Slow to start, slow to fade, and always moving a little. Perfect under chords.
+  - cols:
+      ratio: w60
+      left:
+      - steps:
+        - tap: "[btn:EDIT] ([scr:OSC A]). [knob:ALGORITHM]: pick any wavetable you like."
+        - turn: "Page 2: [scr:VOICES] **4**, [scr:DETUNE] about **15%**."
+        - tap: "[btn:ENV] ([scr:ENV 1]): [scr:ATTACK] about **1.5 s**, [scr:SUSTAIN] all the way up, [scr:RELEASE] about **2 s**."
+        - tap: "[btn:LFO]: [scr:RATE] slow, [scr:DEST] [scr:A WT POS], [scr:AMOUNT] about **30%**."
+        - tap: "[btn:FX]: [scr:CHORUS] and [scr:REVERB] on. Reverb in [scr:HALL], [scr:MIX] about **50%**."
+      right:
+      - screen: {img: chorus, width: 100%, caption: "The CHORUS makes it wide and soft."}
+  - cols:
+      left:
+      - tip:
+          title: LEVEL UP
+          body: Turn the latch on ([btn:OCT-] + [btn:OCT+]) and let a chord ring while you play a melody on top.
+      right:
+      - mission:
+          title: Pad
+          items:
+          - Play three slow chords with chord mode on.
+          - Try another wavetable. Which one sounds the dreamiest?
+
+- class: rec
+  blocks:
+  - recipe_head: {kicker: SOUND RECIPE · BASS, title: ACID LINE, sub: The squelchy 303 sound of acid house., bpm: 130, kit: INIT}
+  - lead: A single note line that slides, with a squealing filter. Made for the sequencer.
+  - cols:
+      ratio: w60
+      left:
+      - steps:
+        - tap: "[btn:GLO] ([scr:VOICING]): [scr:MONO] on, [scr:LEGATO] on, [scr:GLIDE] about **20%**."
+        - tap: "[btn:EDIT] until [scr:FILTER]. [knob:ALGORITHM] to [scr:ACID LADDER]. [scr:CUTOFF] about **25%**, [scr:RES] about **70%**."
+        - turn: "Page 2: [scr:ENV 2] about **50%**. Then [btn:ENV] twice: ENV 2 [scr:DECAY] about **250 ms**, [scr:SUSTAIN] down."
+        - tap: "[btn:FX]: [scr:DISTORTION] on, [knob:ALGORITHM] to [scr:TUBE]."
+        - say: Step-input a 1/16 line (see *Notes, step by step*), then press [btn:PLAY] and twist [scr:CUTOFF] and [scr:RES] on HOME.
+      right:
+      - screen: {img: serum-2-filters, width: 100%, caption: "A ladder filter. RES makes the squelch."}
+  - cols:
+      left:
+      - tip:
+          title: LEVEL UP
+          body: Press [btn:REC] while it plays and record your [scr:CUTOFF] twists. The squelch now moves by itself.
+      right:
+      - mission:
+          title: Acid
+          items:
+          - Make a 1-bar line with two rests.
+          - Record a CUTOFF move into a lane.
+
+- class: rec
+  blocks:
+  - recipe_head: {kicker: SOUND RECIPE · CHORDS, title: PUMPING CHORDS, sub: Chords that breathe with the beat., bpm: 124, kit: INIT}
+  - lead: The PUMP effect ducks the volume on every beat, like the kick drum is pushing the chords away.
+  - cols:
+      ratio: w60
+      left:
+      - steps:
+        - tap: "[btn:EDIT] ([scr:OSC A]), page 2: [scr:VOICES] **5**, [scr:DETUNE] about **20%**."
+        - tap: "[btn:SCL]: [scr:KEY] [scr:C], [scr:SCALE] [scr:Minor], [scr:CHORD] [scr:7TH]."
+        - tap: "[btn:FX]: slot **1** → [scr:PUMP], on. Slot **2** → [scr:REVERB], on."
+        - tap: "[btn:FX] until the [scr:PUMP] page: [scr:RATE] [scr:1/4], [scr:DEPTH] about **80%**."
+        - press: Hold [w:5], then [w:10], then [w:8], then [w:9]. Pump!
+      right:
+      - screen: {img: reverb, width: 100%, caption: "Reverb after PUMP: the space pumps too."}
+  - cols:
+      left:
+      - tip:
+          title: LEVEL UP
+          body: Press [btn:GLO] twice for GLOBAL. [scr:TEMPO] is on its PLAY page, and the pump follows it.
+      right:
+      - mission:
+          title: Pump
+          items:
+          - Make PUMP's DEPTH smaller and bigger.
+          - Change RATE to 1/8 for a faster pump.
+
+- class: rec
+  blocks:
+  - recipe_head: {kicker: SOUND RECIPE · ARP, title: ARP MACHINE, sub: A bubbling pattern that plays itself., bpm: 120, kit: PLUCK}
+  - lead: This one starts from a factory sound. Pick any PLUCK preset and let the arp do the work.
+  - cols:
+      ratio: w60
+      left:
+      - steps:
+        - turn: "[knob:ALGORITHM] on HOME until the category says [scr:PLUCK]."
+        - tap: "[btn:SCL]: a [scr:KEY], [scr:Minor], [scr:CHORD] [scr:TRIAD]."
+        - tap: "[btn:ARP], then [btn:ARP] again to switch it on."
+        - turn: "[knob:ALGORITHM] to [scr:UP/DOWN]. [scr:RATE] [scr:1/16], [scr:OCTAVES] **2**, [scr:GATE] about **50%**."
+        - turn: "Page 2: [scr:LATCH] on. Press one white key and let go."
+      right:
+      - screen: {img: algo-arp, width: 100%, caption: "The ARP page draws the pattern."}
+  - cols:
+      left:
+      - tip:
+          title: LEVEL UP
+          body: Hold [btn:SEQ] and press [btn:SCL], then press keys to move the pattern around. One finger, whole song!
+      right:
+      - mission:
+          title: Arp
+          items:
+          - Try RANDOM and CONVERGE patterns.
+          - Turn CHANCE down a little so some steps skip.
+
+- kicker: FINAL MISSION
+  title: Design your own sound
+  lead: You know everything you need. Plan a sound here, then build it. Fill this page in with a pencil!
+  blocks:
+  - plan:
+    - "Sound name:"
+    - ["Category:", "Slot:"]
+    - "Wavetable (OSC A):"
+    - "Filter type:"
+    - "ENV 1 (slow or fast?):"
+    - "LFO goes to:"
+  - h3: Effects rack (write one effect in each slot)
+  - slots: {count: 7, label: slot}
+  - mission:
+      title: The big one
+      items:
+      - Build your sound from INIT.
+      - Give it movement with an LFO or a macro.
+      - Record a sequence with it.
+      - Save it with your own name and category.
+      - Play it for your family. Take a bow.
+  - cert:
+      title: ★ CERTIFIED SOUND DESIGNER ★
+      line: "Signed: ______________________ &nbsp;&nbsp; Date: ____________"

@@ -1,0 +1,160 @@
+part: 4
+pages:
+
+- layout: opener
+  title: Play<br>it
+  sub: Scales, chords, an arpeggiator and a sequencer that remembers every move.
+  learn:
+  - Make every key sound right with a scale
+  - Play big chords with one finger
+  - Let the arp play for you
+  - Record knob moves and notes in the sequencer
+
+- title: Scales
+  lead: >-
+    Pick a key and a scale, and every note snaps into it. No more wrong notes!
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: scales, width: 62mm, caption: "SCALE: KEY A, scale Minor. The keys on screen show the scale's notes."}
+      right:
+      - steps:
+        - tap: "[btn:SCL]. The keys light up to show the scale."
+        - turn: "[knob:KNOB 1] [scr:KEY]: C, D, E… [scr:--] means off."
+        - turn: "[knob:KNOB 2] [scr:SCALE] (or [knob:ALGORITHM]): 51 of them. Start with [scr:Minor] for moody, [scr:Major] for happy."
+        - press: Play anything. Every note fits!
+      - panel: {marks: ["1 SCL tap @618,371", "2 K1 turn", "3 K2 turn"], view: top, screen: scales}
+  - cols:
+      left:
+      - tip:
+          title: KEEP THE LIGHTS ON
+          body: >-
+            On page 2, set [scr:KEYS LIT] to [scr:ALWAYS] and the scale's keys glow softly on every page.
+      right:
+      - tip:
+          title: WRONG NOTES ON PURPOSE
+          body: >-
+            Page 2's [scr:OUT OF KEY] decides what a note outside the scale does: [scr:CORRECT] moves it,
+            [scr:MUTE] silences it, [scr:THRU] lets it play.
+
+- title: One-finger chords
+  lead: >-
+    A **chord** is a few notes played together. With [scr:CHORD] on, every white key plays a
+    whole chord that fits your scale.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - tap: "[btn:SCL]. Pick a [scr:KEY] and a [scr:SCALE] first."
+        - turn: "[knob:KNOB 3] [scr:CHORD] to [scr:TRIAD]."
+        - press: >-
+            Press [w:5]. A whole chord! [w:5] and [w:12] play the key's home chord. The other white
+            keys play the other chords of the scale.
+        - press: "Hold a **black key** to change the chord's flavour while you play the white keys."
+      right:
+      - panel: {view: keys, key_numbers: true, key_text: black-numbers, black_labels: {B1: ROOT, B2: 3RD, B3: TRIAD, B4: 7TH, B5: 9TH, B6: SUS2, B7: SUS4, B8: 6TH, B9: POWER, B10: OPEN, B11: OCT}}
+      - p: "Labels above the black keys = the chord each one picks."
+  - cards:
+    - title: TRIAD
+      body: The normal three-note chord. Good for everything.
+    - title: 7TH and 9TH
+      body: Smooth and jazzy. Great for chill and house.
+    - title: SUS2 and SUS4
+      body: Floaty, like a question waiting for an answer.
+    - title: POWER
+      body: Rock and dubstep. Big and simple.
+  - tip:
+      title: THE ARP AND SEQUENCER GET THE CHORD TOO
+      body: Chord mode feeds the arp, the sequencer and MIDI. One finger can play a whole arpeggio.
+
+- title: The arpeggiator
+  lead: >-
+    An **arp** plays the notes you hold one at a time, in a pattern: da-da-da-da. Instant music.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: algo-arp, width: 62mm, caption: "ARP: OCTAVES 3, the pattern climbing up."}
+      right:
+      - steps:
+        - tap: "[btn:ARP] to open it, then [btn:ARP] **again** to switch it on. Its light shows it's on."
+        - turn: "[knob:ALGORITHM] picks the pattern: [scr:UP], [scr:DOWN], [scr:UP/DOWN], [scr:RANDOM]… 19 of them."
+        - turn: "[knob:KNOB 1] [scr:RATE]: [scr:1/16] is fast and bubbly, [scr:1/8] calmer."
+        - turn: "[knob:KNOB 3] [scr:OCTAVES]: 2 or 3 makes it climb higher."
+        - press: Hold a chord (or one key with chord mode on).
+      - panel: {marks: ["1 ARP tap", "2 ALGORITHM turn", "3 K1 turn", "4 K3 turn", "5 W5 press"], screen: algo-arp}
+  - cols:
+      left:
+      - tip:
+          title: HANDS FREE
+          body: Turn [knob:SELECT] to page 2. [knob:KNOB 4] [scr:LATCH] on keeps the arp going after you let go.
+      right:
+      - tip:
+          title: SWING IT
+          body: Page 3 is [scr:SWING]. 50% is straight, about 66% is bouncy, 75% is the most.
+
+- title: The motion sequencer
+  lead: >-
+    The sequencer **records your knob moves** and plays them back on a loop. Then it records notes too.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: motion-sequencer, width: 62mm, caption: "SEQ: lane 1 holds a CUTOFF move, lane 2 an A WT POS move."}
+      right:
+      - steps:
+        - tap: "[btn:REC]. From stop you hear four clicks: [scr:IN 4] … [scr:IN 1]."
+        - turn: "Turn a knob, like [scr:CUTOFF] on HOME. Its move goes into a **lane**."
+        - press: Play some keys. The notes go into a note lane.
+        - tap: "[btn:REC] again to stop recording. It keeps looping!"
+        - tap: "[btn:PLAY] stops and starts everything."
+      - panel: {marks: ["1 REC tap @829,522", "2 K1 turn", "3 W5 press", "5 PLAY tap"], screen: motion-sequencer}
+  - cols:
+      left:
+      - h3: On the SEQ page
+      - p: >-
+          [btn:SEQ] shows the 8 lanes. [knob:SELECT] picks a lane. [knob:ALGORITHM] halves or doubles
+          its length (1, 2, 4… bars). Each lane loops on its own.
+      right:
+      - oops:
+          title: UNDO A LANE
+          body: >-
+            Hold [btn:SEQ]: [btn:OCT-] deletes one point, [btn:OCT+] clears the lane. Both together,
+            held, clear every lane (it asks first).
+
+- title: Notes, step by step
+  lead: Not fast enough to play it live? Put notes in one at a time.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - tap: "Stop with [btn:PLAY]. Hold [btn:SEQ] and press [btn:REC]. The page says [scr:STEP]."
+        - turn: "[knob:KNOB 2] [scr:STEP]: how long each step is. [scr:1/16] for a fast line."
+        - press: Press a key. The note goes in and the cursor moves on.
+        - turn: "[knob:KNOB 1] [scr:CURSOR] forward for a **rest** (a gap)."
+        - tap: "[btn:PLAY] to hear it."
+      right:
+      - tip:
+          title: SHORT AND PUNCHY
+          body: "[knob:KNOB 3] [scr:GATE] sets how long each note is, from 10% to 100% of a step."
+  - h3: 27 sequences, one on each key
+  - p: >-
+      Hold [btn:SEQ] and press any key: that key gets its own sequence. While the music plays, it
+      switches on the next bar, so you can chain patterns like a live performer.
+  - cols:
+      left:
+      - tip:
+          title: TRANSPOSE WITH ONE FINGER
+          body: >-
+            Hold [btn:SEQ] and press [btn:SCL]. Now the keys move the whole sequence up or down. The
+            middle F ([w:8]) puts it back. Play a chord progression under your pattern!
+      right:
+      - mission:
+          title: Sequencer
+          items:
+          - Record a CUTOFF move and let it loop.
+          - Step-input a bassline with a rest in it.
+          - Put a different sequence on two keys and switch between them.

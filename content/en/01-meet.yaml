@@ -1,0 +1,179 @@
+part: 1
+pages:
+
+- layout: opener
+  title: Meet<br>SHRUB
+  sub: Serum, the famous synth, squeezed into a box that fits in your backpack.
+  learn:
+  - Put SHRUB on your FM-1
+  - Find every knob and button
+  - Browse 100 ready-made sounds
+  - "Learn the big secret: press again, or hold"
+
+- title: Put SHRUB on your FM-1
+  lead: >-
+    SHRUB is new software for your FM-1. A grown-up can install it in about two minutes,
+    straight from a web page. It's free.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - say: Plug the FM-1 into a computer with a USB cable and switch it on.
+        - say: Open **shrub.audio/editor/install** in Chrome or Edge.
+        - say: Press **Use the SHRUB on this site**, then **Install**, and allow MIDI.
+        - look: The FM-1 says [scr:SHRUB UPDATE]. Don't touch the cable until the installer says it's done.
+        - look: The FM-1 restarts, shows a little tree, and opens on the [scr:HOME] page. Ready!
+      - oops:
+          title: SOMETHING WENT WRONG?
+          body: >-
+            Just run the installer again: it carries on where it stopped. The HELP! pages at the
+            back have more fixes for grown-ups.
+      right:
+      - screen: {img: installer, width: 82mm, caption: "The installer page. It runs in Chrome or Edge on a computer."}
+      - tip:
+          title: GOING BACK IS EASY
+          body: >-
+            SHRUB never touches the part of the FM-1 that starts it up, so you can always put
+            M-VAVE's own software back later.
+
+- title: Meet the FM-1
+  lead: Here's every control. Don't try to remember it all. You'll learn them one at a time.
+  blocks:
+  - panel:
+      view: labels
+      screen: presets
+      callouts:   # [control, label, label x, label y, text anchor]
+      - [MASTER, Volume, 30, 262, end]
+      - [SELECT, Turn pages, 30, 310, end]
+      - [PRESETS, Sounds, 30, 380, end]
+      - [ALGORITHM, Type knob, 30, 440, end]
+      - [OCT-, Octave, 30, 500, end]
+      - [SCREEN, Screen, 395, 225, middle]
+      - [K4, Knobs 1–4, 975, 290, start]
+      - [GLO, Sections, 975, 400, start]
+      - [REC, REC + PLAY, 975, 473, start]
+      - [B11, Black keys, 975, 585, start]
+      - [W16, White keys, 975, 668, start]
+  - cols:
+      left:
+      - h3: Knobs (the round ones)
+      - text: |
+          [knob:MASTER] is the **volume**. [knob:PRESETS] picks a **sound** from anywhere.
+          [knob:SELECT] turns the **pages** of whatever you're looking at.
+          [knob:ALGORITHM] is the **type** knob: it picks the wave, the filter type, an effect's mode…
+
+          [knob:KNOB 1] to [knob:KNOB 4] change whatever the four knobs drawn at the bottom of the
+          screen say. Their job changes on every page!
+      right:
+      - h3: Buttons
+      - p: >-
+          Most buttons open a **section** of the synth: [btn:EDIT], [btn:ENV], [btn:LFO], [btn:FX],
+          [btn:GLO], [btn:SCL], [btn:ARP], [btn:SEQ]. [btn:HOME] takes you back to your sound.
+          [btn:PLAY] and [btn:REC] run the sequencer.
+      - h3: Keys
+      - p: >-
+          27 keys. This book calls them by **number**: white keys 1 to 16 and black keys B1 to B11,
+          from left to right.
+  - panel: {view: keys, key_numbers: true, key_text: black-numbers, width: 80%}
+
+- title: HOME and the presets
+  lead: >-
+    SHRUB comes with **100 ready-made sounds**, called **presets**. HOME shows the one you're playing.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: presets, width: 64mm, caption: "HOME: the category (LEAD), the slot number, the name, and the two waves it uses."}
+      right:
+      - steps:
+        - turn: "[knob:PRESETS] to browse. The name shows straight away; the sound loads when you stop turning."
+        - press: Play some keys.
+        - turn: "[knob:ALGORITHM] jumps to the next **category**: [scr:BASS], [scr:LEAD], [scr:MISC], [scr:PAD], [scr:PLUCK], [scr:SEQ] and [scr:SYNTH]."
+        - turn: >-
+            The four knobs are the ones you'll use most: [scr:CUTOFF] and [scr:RES] (brightness and
+            squeal) and [scr:A POS] and [scr:B POS] (which part of each wave plays).
+      - panel: {marks: ["1 PRESETS turn", "3 ALGORITHM turn", "4 K1 turn", "4 K2 turn"], view: top, screen: presets}
+  - cols:
+      left:
+      - tip:
+          title: FAVOURITES
+          body: >-
+            Love a sound? **Hold** [btn:HOME] for about a second. A star appears next to the
+            category ([scr:PAD *]). Then ALGORITHM finds a [scr:FAVORITES] group with all your stars.
+      right:
+      - oops:
+          title: "\"EDITED, TURN AGAIN\""
+          body: >-
+            Changed a sound and bumped PRESETS? SHRUB doesn't throw your work away. It says
+            [scr:EDITED] [scr:TURN AGAIN]. Press [btn:SAVE] to keep it, or wait a moment and turn again to move on.
+
+- title: "The big secret: press again, or hold"
+  lead: >-
+    Every section button has more than one page. **Press it again** to go further. **Hold** some of
+    them for a surprise.
+  blocks:
+  - cols:
+      left:
+      - bigcard:
+          colour: tap
+          title: PRESS AGAIN
+          body: |
+            [btn:EDIT] opens OSC A. Press again: OSC B → SUB → FILTER.
+
+            The **pills** at the top of the screen show where you are.
+
+            Inside each part, [knob:SELECT] turns its pages (the dots in the header).
+      right:
+      - bigcard:
+          colour: hold
+          title: HOLD
+          body: |
+            **Hold** [btn:HOME] for a second: the sound becomes a favourite.
+
+            **Hold** [btn:GLO] for a second: a glowing **shrub** grows on the screen and dances to
+            your music. Any button brings you back.
+  - h3: "Try it: walk through EDIT"
+  - cols:
+      ratio: w55
+      left:
+      - panel: {marks: ["1 EDIT tap", "2 EDIT tap @776,371", "3 SELECT turn"], view: top, screen: wavetables-in-3d}
+      right:
+      - steps:
+        - tap: "[btn:EDIT]. The screen says [scr:OSC A] and draws its wave in 3D."
+        - tap: "[btn:EDIT] again, and again, and again: [scr:OSC B], [scr:SUB], [scr:FILTER]."
+        - turn: "[knob:SELECT] to flip through the pages of the part you're on."
+        - tap: "[btn:HOME] to go back to your sound."
+      - tip:
+          title: THE OTHER WAY ROUND
+          body: Hold [btn:EDIT] (or [btn:ENV] or [btn:LFO]) and turn [knob:SELECT] to step through the parts backwards too.
+
+- title: First jam
+  lead: Before you change anything, just play. Every preset is a different instrument.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - h3: Higher and lower
+      - steps:
+        - tap: "[btn:OCT-] / [btn:OCT+] move the keys an octave down or up (three each way). The lit button tells you you're away from the middle."
+        - tap: >-
+            [btn:OCT-] and [btn:OCT+] **together**: the **latch**. Notes keep ringing after you let go,
+            like holding a piano pedal. Press both again to let them fade.
+      - h3: Where's the sound?
+      - p: >-
+          The FM-1 has a little speaker. For big basses use headphones. Turn [knob:MASTER] up:
+          its level shows as a tiny arrow on the meter at the top of the screen.
+      right:
+      - panel: {marks: ["1 OCT- tap", "1 OCT+ tap", "2 W8 press", "3 MASTER turn"], screen: presets}
+      - tip:
+          title: CHORDS THAT HANG
+          body: >-
+            With the latch on, hold a low note, let go, then play a tune over it with your other hand.
+            Press a latched key again to stop just that note.
+  - mission:
+      title: Sound explorer
+      items:
+      - "Find a favourite in every category. Write them here: ______________________"
+      - Star three sounds with HOLD HOME, then find them with ALGORITHM.
+      - Hold GLO and watch the shrub grow while you play.
