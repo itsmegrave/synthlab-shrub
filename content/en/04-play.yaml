@@ -3,12 +3,13 @@ pages:
 
 - layout: opener
   title: Play<br>it
-  sub: Scales, chords, an arpeggiator and a sequencer that remembers every move.
+  sub: Scales, chords, an arpeggiator, a sequencer that remembers every move, and drums.
   learn:
   - Make every key sound right with a scale
   - Play big chords with one finger
   - Let the arp play for you
   - Record knob moves and notes in the sequencer
+  - Program beats on the drum machine
 
 - title: Scales
   lead: >-
@@ -140,10 +141,11 @@ pages:
       - tip:
           title: SHORT AND PUNCHY
           body: "[knob:KNOB 3] [scr:GATE] sets how long each note is, from 10% to 100% of a step."
-  - h3: 27 sequences, one on each key
+  - h3: 19 sequences and 8 drum patterns on the keys
   - p: >-
-      Hold [btn:SEQ] and press any key: that key gets its own sequence. While the music plays, it
-      switches on the next bar, so you can chain patterns like a live performer.
+      Hold [btn:SEQ] and press one of the **lowest 19 keys**: that key gets its own sequence. While the
+      music plays, it switches on the next bar, so you can chain patterns like a live performer.
+      The **top 8 keys** hold the drum patterns, D1 to D8 (next page).
   - cols:
       left:
       - tip:
@@ -158,3 +160,74 @@ pages:
           - Record a CUTOFF move and let it loop.
           - Step-input a bassline with a rest in it.
           - Put a different sequence on two keys and switch between them.
+
+- title: The drum machine
+  lead: >-
+    SHRUB has a drum machine with **12 drums**. It plays along with your synth sounds, on the same
+    beat.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: drums-xox, width: 62mm, caption: "DRUMS in XOX mode: KICK 1 on steps 5, 9 and 13."}
+      right:
+      - steps:
+        - hold: "[btn:SEQ] and press [btn:HOME]. The [scr:DRUMS] page opens in [scr:XOX] mode."
+        - press: >-
+            A **black key** picks the drum: [b:1] [scr:KICK 1], [b:3] [scr:SNARE 1], [b:4] [scr:CLAP],
+            [b:7] [scr:CL HAT]… The name shows at the bottom of the grid.
+        - press: >-
+            Each **white key** is a step: [w:1] to [w:16]. Press one to switch a hit on, press again
+            to switch it off.
+        - tap: "[btn:PLAY]. The beat loops, and the lit key runs along the steps."
+      - panel: {marks: ["1 SEQ hold", "1 HOME tap @565,522", "2 B1 press", "3 W5 press", "4 PLAY tap"], black_labels: grid, width: 100%}
+  - cols:
+      left:
+      - tip:
+          title: SHAPE EACH DRUM
+          body: >-
+            The four knobs change with the drum: a kick has [scr:TRANS], [scr:PITCH], [scr:BEND] and
+            [scr:DECAY]; a snare has [scr:TUNE], [scr:SNAP], [scr:FM/RING] and [scr:DECAY]. Tune your kick
+            down until it's HUGE.
+      right:
+      - tip:
+          title: THE 12TH DRUM
+          body: >-
+            [knob:SELECT] also steps through the drums. It's the only way to [scr:RIM], the twelfth one:
+            there are only 11 black keys.
+
+- title: Drum tricks
+  lead: Patterns, live drumming and a different sound on every step.
+  blocks:
+  - cols:
+      left:
+      - screen: {img: drums-lock, width: 100%, caption: "Holding step 9 and turning KNOB 1: LOCK 1.3.1, TRANS *34."}
+      - h3: A step of its own
+      - p: >-
+          **Hold** a step's white key and turn a knob. The screen says [scr:LOCK] and the value shows with
+          a [scr:*]: only that hit changes. A higher kick on one step, a longer snare on another.
+      right:
+      - screen: {img: drums-seq, width: 100%, caption: "Holding SEQ on the DRUMS page."}
+      - h3: Hold SEQ on the DRUMS page
+      - p: >-
+          [scr:PATCHAIN] chains the patterns, [scr:SWING] makes them bounce, [scr:DRUM LVL] is their volume,
+          and [scr:DRUM BUS] sends them out on their own ([scr:MAIN]) or through the effects rack.
+          While you hold it, [btn:OCT-] deletes a step, [btn:OCT+] clears the drum's lane.
+  - cols:
+      left:
+      - h3: Eight patterns
+      - p: >-
+          Hold [btn:SEQ] and press one of the top 8 keys ([w:12] is D1, [b:9] D2, [w:13] D3…).
+          The screen says [scr:DRUMS 2] [scr:SELECTED]. Pressing the pattern that's playing **mutes** it.
+          [knob:ALGORITHM] sets its length: 1, 2… bars.
+      right:
+      - h3: Play them live
+      - p: >-
+          Hold [btn:SEQ] and press [btn:HOME] again: [scr:LIVE PADS]. Now the keys play the drums, from
+          [scr:KICK 1] on every C. Press [btn:REC], wait for the count-in and drum along.
+  - mission:
+      title: Drummer
+      items:
+      - Program a beat with KICK 1, CLAP and CL HAT.
+      - Lock one hi-hat step to sound different.
+      - Make a second pattern and switch between D1 and D2 while it plays.

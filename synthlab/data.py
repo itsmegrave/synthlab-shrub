@@ -17,15 +17,15 @@ DRUM_COLOURS = ['#FF6A1A', '#FF8A3D', '#2F7BFF', '#B84DFF', '#19B36B', '#0E9AA7'
 DRUM_SHORT = ['KICK', 'KICK 2', 'SNARE', 'CLAP', 'HAT', 'OPEN', 'PEDAL', 'RIM', 'SNR2', 'TOM L', 'TOM H',
               'CRASH', 'RIDE', 'SHAKE', 'CONGA', 'BELL']
 
-# Beat grid: which black key picks which sound (and its colour in recipe grids)
+# SHRUB 1.55 drums, XOX mode: black keys B1-B11 pick the first 11 drums (RIM only with SELECT)
 GRID_SOUNDS = {
-    'KICK': (1, '#FF6A1A'), 'SNARE': (2, '#2F7BFF'), 'RIM': (3, '#FF3D6E'),
-    'CLAP': (4, '#B84DFF'), 'HAT': (5, '#19B36B'), 'OPEN HAT': (6, '#0E9AA7'),
-    'TOMS': (7, '#8B5E3C'), 'CRASH': (8, '#D9A400'), 'RIDE': (9, '#C98B00'),
-    'SHAKER': (10, '#7D8590'), 'COWBELL': (11, '#5A6270'),
+    'KICK 1': (1, '#FF6A1A'), 'KICK 2': (2, '#FF8A3D'), 'SNARE 1': (3, '#2F7BFF'),
+    'CLAP': (4, '#B84DFF'), 'SNARE 2': (5, '#5B95FF'), 'LO TOM': (6, '#8B5E3C'),
+    'CL HAT': (7, '#19B36B'), 'HI TOM': (8, '#A87650'), 'COWBELL': (9, '#5A6270'),
+    'FM PERC': (10, '#D9A400'), 'OP HAT': (11, '#0E9AA7'),
 }
-BLACK_KEY_SHORT = ['KICK', 'SNARE', 'RIM', 'CLAP', 'HAT', 'OPEN', 'TOMS', 'CRASH', 'RIDE', 'SHAKE', 'BELL']
-BLACK_KEY_SOUND = ['KICK', 'SNARE', 'RIM', 'CLAP', 'HAT', 'OPEN HAT', 'TOMS', 'CRASH', 'RIDE', 'SHAKER', 'COWBELL']
+BLACK_KEY_SHORT = ['KICK1', 'KICK2', 'SNR1', 'CLAP', 'SNR2', 'LTOM', 'CHAT', 'HTOM', 'BELL', 'FM', 'OHAT']
+BLACK_KEY_SOUND = list(GRID_SOUNDS)
 
 # Hold FX + white key
 PUNCH_FX = ['loop 1/4', 'loop 1/8', 'loop 1/16', 'loop 1/32', 'stutter', 'reverse', 'tape stop', 'half speed',

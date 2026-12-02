@@ -55,7 +55,7 @@ pages:
           Hold **HOME** while switching on (again to unlock): only the keys, OCT, PRESETS and the volume
           work, capped where it was set. It survives switching off. Save first: PRESETS drops unsaved edits.
       - h3: Version
-      - p: Press GLO twice, then turn SELECT to the INFO page. This book was written for SHRUB 1.52.
+      - p: Press GLO twice, then turn SELECT to the INFO page. This book was written for SHRUB 1.55.
   - note: >-
       SHRUB is free firmware by Steve Duda, © 2026 Xfer Inc. All rights reserved. Serum is a trademark
       of Xfer Records. M-VAVE and FM-1 are trademarks of their owners. Screen images are from
@@ -99,7 +99,8 @@ pages:
           - ["[btn:REC]", "record into lanes (from stop: count-in)"]
           - ["[btn:PLAY]", "start / stop"]
           - ["[btn:SEQ] + [btn:REC]", "step input (stopped)"]
-          - ["[btn:SEQ] + key", "pick sequence 1–27"]
+          - ["[btn:SEQ] + [btn:HOME]", "drums (again: XOX ↔ PADS)"]
+          - ["[btn:SEQ] + key", "pick sequence 1–19 (top 8 keys: drum patterns)"]
           - ["[btn:SEQ] + [btn:OCT-]", "delete a point"]
           - ["[btn:SEQ] + [btn:OCT+]", "clear the lane"]
           - ["[btn:SEQ] + [btn:SCL]", "transpose with the keys"]

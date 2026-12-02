@@ -244,6 +244,45 @@ pages:
           - Try RANDOM and CONVERGE patterns.
           - Turn CHANCE down a little so some steps skip.
 
+- class: rec
+  kicker: BEAT RECIPES
+  title: Drum patterns
+  lead: >-
+    Open the drums ([btn:SEQ] + [btn:HOME]), pick each drum with its black key, then press the
+    white keys shown in the squares. [btn:PLAY]!
+  blocks:
+  - minirec:
+      title: HOUSE
+      bpm: 124
+      kit: D1
+      rows:
+      - [KICK 1, [1, 5, 9, 13]]
+      - [CLAP, [5, 13]]
+      - [CL HAT, [3, 7, 11, 15]]
+      - [OP HAT, [16]]
+  - minirec:
+      title: BREAKBEAT
+      bpm: 132
+      kit: D2
+      rows:
+      - [KICK 1, [1, 8, 11]]
+      - [SNARE 1, [5, 13]]
+      - [CL HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+  - minirec:
+      title: TRAP
+      bpm: 140
+      kit: D3
+      rows:
+      - [KICK 2, [1, 7, 11]]
+      - [CLAP, [9]]
+      - [CL HAT, [1, 3, 5, 7, 9, 11, 13, 14, 15, 16]]
+      note: "Hold [btn:SEQ] and turn [scr:SWING] up a little for the hats. Hold step 16 and turn [scr:TUNE] up: a lifted last hat."
+  - tip:
+      title: DRUMS + SYNTH
+      body: >-
+        Play the **pumping chords** or the **acid line** over a beat. Press [btn:PLAY] once and the
+        drums and the sequencer start together.
+
 - kicker: FINAL MISSION
   title: Design your own sound
   lead: You know everything you need. Plan a sound here, then build it. Fill this page in with a pencil!
