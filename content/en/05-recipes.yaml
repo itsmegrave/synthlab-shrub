@@ -324,13 +324,13 @@ pages:
 
 - class: rec
   blocks:
-  - recipe_head: {kicker: BEAT RECIPE · RAP NACIONAL, title: DIÁRIO STYLE, sub: "Boom bap in the style of Racionais MC's \"Diário de um Detento\" (1997).", bpm: 87, kit: D7}
+  - recipe_head: {kicker: BEAT RECIPE · RAP NACIONAL, title: VIDA LOKA STYLE, sub: "Boom bap in the style of Racionais MC's \"Vida Loka (Parte 1)\" (2002).", bpm: 82, kit: D7}
   - lead: >-
-      A slow, heavy rap beat: same tempo and key as the song, our own pattern. The original is built
-      from samples, so here the drums and a dark pad do the job.
+      A slow, heavy rap beat at the song's tempo and in its key. The drum pattern and the chords are
+      ours, in the same spirit: the drums and a dark pad do the job.
   - minirec:
       title: THE BEAT
-      bpm: 87
+      bpm: 82
       kit: D7
       rows:
       - [KICK 1, [1, 8, 11]]
@@ -342,8 +342,8 @@ pages:
       ratio: w60
       left:
       - steps:
-        - tap: "[btn:GLO] twice (GLOBAL): [scr:TEMPO] to **87**."
-        - tap: "[btn:SCL]: [scr:KEY] [scr:A#], [scr:SCALE] [scr:Minor]. The song's key."
+        - tap: "[btn:GLO] twice (GLOBAL): [scr:TEMPO] to **82**."
+        - tap: "[btn:SCL]: [scr:KEY] [scr:G#], [scr:SCALE] [scr:Minor]. The song's key."
         - turn: "Build the **dreamy pad** (a few pages back), but with [scr:ATTACK] short so it hits on the beat."
         - press: "Chord mode on ([scr:CHORD] [scr:TRIAD]). Hold [w:5] for two bars, then [w:3] for two bars."
         - tap: "[btn:PLAY] and let it roll."
@@ -356,7 +356,7 @@ pages:
   - mission:
       title: Rap nacional
       items:
-      - Make the beat at 87 BPM with swing.
+      - Make the beat at 82 BPM with swing.
       - Write four lines of your own and rap them over it.
 
 - kicker: FINAL MISSION
