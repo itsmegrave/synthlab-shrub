@@ -40,8 +40,7 @@ pages:
           and the MIDI map to one .shrubbank file: a good backup.
       - h3: Recording
       - p: >-
-          USB carries SHRUB's audio to the computer. **USB LEVEL** (GLOBAL → PORTS) can silence the
-          speaker while you monitor from the computer.
+          USB carries SHRUB's audio to the computer. **USB LEVEL** (GLOBAL → PORTS) can mute the speaker.
       right:
       - h3: Rescue
       - table:

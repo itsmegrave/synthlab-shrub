@@ -30,7 +30,7 @@ pages:
             Just run the installer again: it carries on where it stopped. The HELP! pages at the
             back have more fixes for grown-ups.
       right:
-      - screen: {img: installer, width: 82mm, caption: "The installer page. It runs in Chrome or Edge on a computer."}
+      - screen: {img: installer, width: 100%, caption: "The installer page. It runs in Chrome or Edge on a computer."}
       - tip:
           title: GOING BACK IS EASY
           body: >-

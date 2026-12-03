@@ -124,6 +124,13 @@ FIT_JS = '''() => { const out=[];
   h(lo); out.push(Math.round(lo*100)); });
  return out; }'''
 
+# Pages where something sticks out past the page edge (a fixed-width picture in a narrow column, say).
+OVERFLOW_JS = '''() => { const out = [];
+ document.querySelectorAll('.page').forEach((pg, i) => { const r = pg.getBoundingClientRect();
+  for (const e of pg.querySelectorAll('*')) { const b = e.getBoundingClientRect();
+   if (b.width && b.height && (b.right - r.right > 1 || b.bottom - r.bottom > 1)) { out.push(i + 1); break; } } });
+ return out; }'''
+
 
 def build_pdf(html_path):
     import asyncio
@@ -143,6 +150,9 @@ def build_pdf(html_path):
             small = [i for i, s in enumerate(scales) if s < 90]
             if small:
                 print(f'  warning: {len(small)} page(s) had to shrink below 90%: content may be too long')
+            over = await pg.evaluate(OVERFLOW_JS)
+            if over:
+                print(f'  warning: something sticks out past the edge on page(s) {over}')
             await pg.pdf(path=pdf, format='A4', print_background=True, prefer_css_page_size=True)
             await b.close()
     asyncio.run(run())
