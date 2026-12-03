@@ -188,14 +188,16 @@ def b_keylist(v, c):
     return '<div class="keylist">' + ''.join(out) + '</div>'
 
 
-def meta(bpm, kit, c, row=False):
-    return (f'<div class="meta"><span class="pill tempo">{c.s["tempo"]} <b>{bpm}</b></span>'
-            f'<span class="pill kit">{c.s["kit"]} <b>{kit}</b></span></div>')
+def meta(v, c):
+    # a beat names the drum pattern it goes on; a sound names the preset it starts from
+    label, val = (c.s['pattern'], v['pattern']) if 'pattern' in v else (c.s['kit'], v['kit'])
+    return (f'<div class="meta"><span class="pill tempo">{c.s["tempo"]} <b>{v["bpm"]}</b></span>'
+            f'<span class="pill kit">{label} <b>{val}</b></span></div>')
 
 
 def b_recipe_head(v, c):
     return (f'<div class="rhead"><div><div class="rk">{c.i(v["kicker"])}</div><h1>{c.i(v["title"])}</h1>'
-            f'<p class="sub2">{c.i(v.get("sub"))}</p></div>{meta(v["bpm"], v["kit"], c)}</div>')
+            f'<p class="sub2">{c.i(v.get("sub"))}</p></div>{meta(v, c)}</div>')
 
 
 def b_howto(v, c):
@@ -204,7 +206,7 @@ def b_howto(v, c):
 
 def b_minirec(v, c):
     note = f'<p class="note">{c.i(v["note"])}</p>' if v.get('note') else ''
-    return (f'<div class="minirec"><div class="mrh"><h2>{c.i(v["title"])}</h2>{meta(v["bpm"], v["kit"], c)}</div>'
+    return (f'<div class="minirec"><div class="mrh"><h2>{c.i(v["title"])}</h2>{meta(v, c)}</div>'
             f'{b_grid(v["rows"], c)}{note}</div>')
 
 

@@ -25,6 +25,7 @@ grid_label: SOUND · PICK WITH
 soft: soft
 tempo: TEMPO
 kit: START
+pattern: PATTERN
 # {kit} and {bpm} are filled in for each recipe
 howto: >-
   **Start from** [scr:{kit}] · tempo **{bpm}** · follow the steps, then play!

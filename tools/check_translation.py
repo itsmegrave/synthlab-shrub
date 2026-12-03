@@ -15,7 +15,7 @@ from synthlab.build import load
 
 # Keys whose entire value is a device fact or layout setting (must match en verbatim)
 FACTS = {
-    'marks', 'bpm', 'kit', 'lit', 'view', 'screen', 'img', 'start', 'n', 'count',
+    'marks', 'bpm', 'kit', 'pattern', 'lit', 'view', 'screen', 'img', 'start', 'n', 'count',
     'layout', 'part', 'class', 'style', 'ratio', 'colour', 'letter',
     'key_numbers', 'key_text', 'black_labels', 'white_labels', 'tags', 'dim',
     'first', 'small', 'grid', 'keylist',

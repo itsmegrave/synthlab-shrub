@@ -38,6 +38,13 @@ pages:
       body: >-
         Press [btn:GLO] twice for GLOBAL. [scr:TEMPO] is on its PLAY page. Set it to the
         recipe's number.
+  - h3: The labels next to each recipe's title
+  - table:
+      style: mini
+      rows:
+      - ["[scr:TEMPO] **124**", "The speed to set (GLOBAL → PLAY page → TEMPO)."]
+      - ["[scr:START] **INIT**", "Sound recipes: the sound you begin from. **INIT** is an empty slot (101 or higher); **PLUCK** means any preset in the PLUCK category."]
+      - ["[scr:PATTERN] **D1**", "Drum recipes: the drum pattern to build the beat in, D1 to D8. Each beat gets its own, so none is lost. Pick one with [btn:SEQ] + one of the top 8 keys."]
   - tip:
       title: THE NUMBERS ARE A START
       body: >-
@@ -254,7 +261,7 @@ pages:
   - minirec:
       title: DUBSTEP
       bpm: 140
-      kit: D1
+      pattern: D1
       rows:
       - [KICK 1, [1, 11]]
       - [SNARE 1, [9]]
@@ -264,7 +271,7 @@ pages:
   - minirec:
       title: FUTURE BASS
       bpm: 150
-      kit: D2
+      pattern: D2
       rows:
       - [KICK 1, [1, 4, 11]]
       - [CLAP, [9]]
@@ -274,7 +281,7 @@ pages:
   - minirec:
       title: DRUM & BASS
       bpm: 174
-      kit: D3
+      pattern: D3
       rows:
       - [KICK 1, [1, 11]]
       - [SNARE 1, [5, 13]]
@@ -291,7 +298,7 @@ pages:
   - minirec:
       title: BIG ROOM
       bpm: 128
-      kit: D4
+      pattern: D4
       rows:
       - [KICK 1, [1, 5, 9, 13]]
       - [CLAP, [5, 13]]
@@ -300,7 +307,7 @@ pages:
   - minirec:
       title: TRAP
       bpm: 140
-      kit: D5
+      pattern: D5
       rows:
       - [KICK 2, [1, 7, 11]]
       - [CLAP, [9]]
@@ -309,7 +316,7 @@ pages:
   - minirec:
       title: HOUSE
       bpm: 124
-      kit: D6
+      pattern: D6
       rows:
       - [KICK 1, [1, 5, 9, 13]]
       - [CLAP, [5, 13]]
@@ -324,14 +331,14 @@ pages:
 
 - class: rec
   blocks:
-  - recipe_head: {kicker: BEAT RECIPE · RAP NACIONAL, title: VIDA LOKA STYLE, sub: "Boom bap in the style of Racionais MC's \"Vida Loka (Parte 1)\" (2002).", bpm: 82, kit: D7}
+  - recipe_head: {kicker: BEAT RECIPE · RAP NACIONAL, title: VIDA LOKA STYLE, sub: "Boom bap in the style of Racionais MC's \"Vida Loka (Parte 1)\" (2002).", bpm: 82, pattern: D7}
   - lead: >-
       A slow, heavy rap beat at the song's tempo, with its two chords: **G#m** and **Emaj7**, one bar
       each, over and over. The drum pattern is ours, in the same spirit.
   - minirec:
       title: THE BEAT
       bpm: 82
-      kit: D7
+      pattern: D7
       rows:
       - [KICK 1, [1, 8, 11]]
       - [SNARE 1, [5, 13]]
