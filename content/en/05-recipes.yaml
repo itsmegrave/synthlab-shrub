@@ -326,8 +326,8 @@ pages:
   blocks:
   - recipe_head: {kicker: BEAT RECIPE · RAP NACIONAL, title: VIDA LOKA STYLE, sub: "Boom bap in the style of Racionais MC's \"Vida Loka (Parte 1)\" (2002).", bpm: 82, kit: D7}
   - lead: >-
-      A slow, heavy rap beat at the song's tempo and in its key. The drum pattern and the chords are
-      ours, in the same spirit: the drums and a dark pad do the job.
+      A slow, heavy rap beat at the song's tempo, with its two chords: **G#m** and **Emaj7**, one bar
+      each, over and over. The drum pattern is ours, in the same spirit.
   - minirec:
       title: THE BEAT
       bpm: 82
@@ -345,14 +345,18 @@ pages:
         - tap: "[btn:GLO] twice (GLOBAL): [scr:TEMPO] to **82**."
         - tap: "[btn:SCL]: [scr:KEY] [scr:G#], [scr:SCALE] [scr:Minor]. The song's key."
         - turn: "Build the **dreamy pad** (a few pages back), but with [scr:ATTACK] short so it hits on the beat."
-        - press: "Chord mode on ([scr:CHORD] [scr:TRIAD]). Hold [w:5] for two bars, then [w:3] for two bars."
-        - tap: "[btn:PLAY] and let it roll."
+        - tap: "[btn:SCL] again: [scr:CHORD] to [scr:7TH]. Now [w:5] plays **G#m7** and [w:10] plays **Emaj7**."
+        - tap: "[btn:SEQ]: [knob:ALGORITHM] until the lane is **2** bars. Stop, hold [btn:SEQ] and press [btn:REC] (step input)."
+        - turn: "[knob:KNOB 2] [scr:STEP] to a whole bar, [knob:KNOB 3] [scr:GATE] to **100%**."
+        - press: "Press [w:5], then [w:10]. Press [btn:REC] to finish."
+        - tap: "[btn:PLAY]: the chords and the drums loop together."
       right:
       - tip:
-          title: LEVEL UP
+          title: WHY G#m AND NOT Am?
           body: >-
-            Record the chords into a sequence with [btn:REC], so the pad loops under the beat.
-            Then turn [scr:CUTOFF] down to make it darker.
+            Guitar chord sheets write this song as **Am – F7M**, played on a guitar tuned half a step
+            down. Down half a step, Am sounds as G#m and F7M as Emaj7. The song's first chord is a plain
+            triad: press [b:3] (TRIAD) before [w:5] if you want it exact.
   - mission:
       title: Rap nacional
       items:
