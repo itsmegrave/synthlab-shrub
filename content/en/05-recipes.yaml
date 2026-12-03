@@ -322,6 +322,43 @@ pages:
         Each beat lives on its own pattern (D1 to D6). Hold [btn:SEQ] and press a top key to jump between
         them: one press of [btn:PLAY] runs the drums and the sequencer together.
 
+- class: rec
+  blocks:
+  - recipe_head: {kicker: BEAT RECIPE · RAP NACIONAL, title: DIÁRIO STYLE, sub: "Boom bap in the style of Racionais MC's \"Diário de um Detento\" (1997).", bpm: 87, kit: D7}
+  - lead: >-
+      A slow, heavy rap beat: same tempo and key as the song, our own pattern. The original is built
+      from samples, so here the drums and a dark pad do the job.
+  - minirec:
+      title: THE BEAT
+      bpm: 87
+      kit: D7
+      rows:
+      - [KICK 1, [1, 8, 11]]
+      - [SNARE 1, [5, 13]]
+      - [CL HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+      - [OP HAT, [15]]
+      note: "Hold [btn:SEQ] on the DRUMS page and turn [scr:SWING] to about **58%**: that lazy boom-bap bounce."
+  - cols:
+      ratio: w60
+      left:
+      - steps:
+        - tap: "[btn:GLO] twice (GLOBAL): [scr:TEMPO] to **87**."
+        - tap: "[btn:SCL]: [scr:KEY] [scr:A#], [scr:SCALE] [scr:Minor]. The song's key."
+        - turn: "Build the **dreamy pad** (a few pages back), but with [scr:ATTACK] short so it hits on the beat."
+        - press: "Chord mode on ([scr:CHORD] [scr:TRIAD]). Hold [w:5] for two bars, then [w:3] for two bars."
+        - tap: "[btn:PLAY] and let it roll."
+      right:
+      - tip:
+          title: LEVEL UP
+          body: >-
+            Record the chords into a sequence with [btn:REC], so the pad loops under the beat.
+            Then turn [scr:CUTOFF] down to make it darker.
+  - mission:
+      title: Rap nacional
+      items:
+      - Make the beat at 87 BPM with swing.
+      - Write four lines of your own and rap them over it.
+
 - kicker: FINAL MISSION
   title: Design your own sound
   lead: You know everything you need. Plan a sound here, then build it. Fill this page in with a pencil!
