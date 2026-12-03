@@ -7,7 +7,7 @@ pages:
   screen: presets
   owner: "This synth lab belongs to:"
   footer: >-
-    For the M-VAVE FM-1 running the SHRUB 1.55 firmware<br>Layout and FM-1 drawing adapted from
+    For the M-VAVE FM-1 running the SHRUB 1.59 firmware<br>Layout and FM-1 drawing adapted from
     BEAT LAB (github.com/mateusz-michalik/beatlab-fm1) · CC BY-SA 4.0
 
 - title: How this book works

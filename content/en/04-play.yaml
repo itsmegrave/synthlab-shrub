@@ -3,13 +3,14 @@ pages:
 
 - layout: opener
   title: Play<br>it
-  sub: Scales, chords, an arpeggiator, a sequencer that remembers every move, and drums.
+  sub: Scales, chords, an arpeggiator, a sequencer that remembers every move, drums and a bass.
   learn:
   - Make every key sound right with a scale
   - Play big chords with one finger
   - Let the arp play for you
   - Record knob moves and notes in the sequencer
   - Program beats on the drum machine
+  - Add the 303-style BASS voice
 
 - title: Scales
   lead: >-
@@ -141,11 +142,11 @@ pages:
       - tip:
           title: SHORT AND PUNCHY
           body: "[knob:KNOB 3] [scr:GATE] sets how long each note is, from 10% to 100% of a step."
-  - h3: 19 sequences and 8 drum patterns on the keys
+  - h3: 27 sequences, one on each key
   - p: >-
-      Hold [btn:SEQ] and press one of the **lowest 19 keys**: that key gets its own sequence. While the
-      music plays, it switches on the next bar, so you can chain patterns like a live performer.
-      The **top 8 keys** hold the drum patterns, D1 to D8 (next page).
+      Hold [btn:SEQ] and press any key: that key gets its own sequence. While the music plays, it
+      switches on the next bar, so you can chain patterns like a live performer. (On the DRUMS page,
+      the top 8 keys pick drum patterns instead.)
   - cols:
       left:
       - tip:
@@ -163,23 +164,23 @@ pages:
 
 - title: The drum machine
   lead: >-
-    SHRUB has a drum machine with **12 drums**. It plays along with your synth sounds, on the same
-    beat.
+    SHRUB has a drum machine with **12 drums** and 8 patterns. It plays along with your synth sound,
+    on the same beat, without using any of its voices.
   blocks:
   - cols:
       ratio: w45
       left:
-      - screen: {img: drums-xox, width: 62mm, caption: "DRUMS in XOX mode: KICK 1 on steps 5, 9 and 13."}
+      - screen: {img: drums-xox, width: 62mm, caption: "DRUMS in X0X mode: KICK 1 on steps 5, 9 and 13."}
       right:
       - steps:
-        - hold: "[btn:SEQ] and press [btn:HOME]. The [scr:DRUMS] page opens in [scr:XOX] mode."
+        - hold: "[btn:SEQ] and press [btn:HOME]. The [scr:DRUMS] page opens in [scr:X0X] mode."
         - press: >-
-            A **black key** picks the drum: [b:1] [scr:KICK 1], [b:3] [scr:SNARE 1], [b:4] [scr:CLAP],
-            [b:7] [scr:CL HAT]… The name shows at the bottom of the grid.
+            A **black key** picks the drum (silently): [b:1] [scr:KICK 1], [b:3] [scr:SNARE 1], [b:4] [scr:CLAP],
+            [b:7] [scr:CL HAT]… Press it again to hear it.
         - press: >-
             Each **white key** is a step: [w:1] to [w:16]. Press one to switch a hit on, press again
             to switch it off.
-        - tap: "[btn:PLAY]. The beat loops, and the lit key runs along the steps."
+        - tap: "[btn:PLAY]. The beat loops, and a white light runs along the steps."
       - panel: {marks: ["1 SEQ hold", "1 HOME tap @565,522", "2 B1 press", "3 W5 press", "4 PLAY tap"], black_labels: grid, width: 100%}
   - cols:
       left:
@@ -187,47 +188,86 @@ pages:
           title: SHAPE EACH DRUM
           body: >-
             The four knobs change with the drum: a kick has [scr:TRANS], [scr:PITCH], [scr:BEND] and
-            [scr:DECAY]; a snare has [scr:TUNE], [scr:SNAP], [scr:FM/RING] and [scr:DECAY]. Tune your kick
-            down until it's HUGE.
+            [scr:DECAY]; a snare has [scr:TUNE], [scr:SNAP], [scr:FM/RING] and [scr:DECAY].
+            [knob:SELECT] steps through all 12, and it's the only way to [scr:RIM].
       right:
       - tip:
-          title: THE 12TH DRUM
+          title: SIX READY-MADE KITS
           body: >-
-            [knob:SELECT] also steps through the drums. It's the only way to [scr:RIM], the twelfth one:
-            there are only 11 black keys.
+            Hold [btn:SCL] and turn [knob:PRESETS]: [scr:CLASSIC], [scr:808], [scr:909], [scr:ELECTRO],
+            [scr:LO-FI] or [scr:TECHNO]. Your steps stay; only the sounds change.
 
 - title: Drum tricks
-  lead: Patterns, live drumming and a different sound on every step.
+  lead: Accents, a different sound on every step, more patterns and live drumming.
   blocks:
   - cols:
       left:
       - screen: {img: drums-lock, width: 100%, caption: "Holding step 9 and turning KNOB 1: LOCK 1.3.1, TRANS *34."}
       - h3: A step of its own
       - p: >-
-          **Hold** a step's white key and turn a knob. The screen says [scr:LOCK] and the value shows with
-          a [scr:*]: only that hit changes. A higher kick on one step, a longer snare on another.
+          **Hold** a step's white key and turn a knob. The value shows with a [scr:*]: only that hit
+          changes. Turn [knob:SELECT] instead to give the step a **chance** (it plays only sometimes).
+          [btn:OCT-] while holding clears the step's locks.
       right:
-      - screen: {img: drums-seq, width: 100%, caption: "Holding SEQ on the DRUMS page."}
-      - h3: Hold SEQ on the DRUMS page
-      - p: >-
-          [scr:PATCHAIN] chains the patterns, [scr:SWING] makes them bounce, [scr:DRUM LVL] is their volume,
-          and [scr:DRUM BUS] sends them out on their own ([scr:MAIN]) or through the effects rack.
-          While you hold it, [btn:OCT-] deletes a step, [btn:OCT+] clears the drum's lane.
+      - h3: Hold SCL for more
+      - table:
+          style: mini
+          rows:
+          - ["[btn:SCL] + white key", "**accent**: a louder hit"]
+          - ["[btn:SCL] + black key", "**mute** that drum"]
+          - ["[btn:SCL] + [knob:PRESETS]", "load a kit"]
+          - ["[btn:SCL] + [knob:SELECT]", "randomize: right one drum, left the kit"]
+          - ["tap [btn:SCL]", "knobs: drum SOUND ↔ STEP EDIT (HIT, CHANCE)"]
   - cols:
       left:
       - h3: Eight patterns
       - p: >-
-          Hold [btn:SEQ] and press one of the top 8 keys ([w:12] is D1, [b:9] D2, [w:13] D3…).
-          The screen says [scr:DRUMS 2] [scr:SELECTED]. Pressing the pattern that's playing **mutes** it.
-          [knob:ALGORITHM] sets its length: 1, 2… bars.
+          On the DRUMS page, hold [btn:SEQ] and press one of the top 8 keys ([w:12] is D1, [b:9] D2,
+          [w:13] D3…), or turn [knob:PRESETS]. Pressing the pattern that's playing **mutes** it.
+          [knob:ALGORITHM] sets its length, up to 4 bars; [btn:OCT-] [btn:OCT+] show the other bars.
+      - p: >-
+          Holding [btn:SEQ] there: [scr:PATCHAIN] chains patterns, [scr:SWING] makes them bounce,
+          [btn:OCT+] clears the drum's row, [btn:OCT-] + [btn:OCT+] clear the pattern.
       right:
       - h3: Play them live
       - p: >-
-          Hold [btn:SEQ] and press [btn:HOME] again: [scr:LIVE PADS]. Now the keys play the drums, from
-          [scr:KICK 1] on every C. Press [btn:REC], wait for the count-in and drum along.
+          Hold [btn:SEQ] and press [btn:HOME] again: [scr:LIVE PADS]. Now the middle octave of keys
+          (C to B, starting at [w:5]) plays the 12 drums. With the beat playing, press [btn:REC] and
+          drum along: your hits land on the nearest step.
   - mission:
       title: Drummer
       items:
-      - Program a beat with KICK 1, CLAP and CL HAT.
-      - Lock one hi-hat step to sound different.
+      - Program a beat with KICK 1, CLAP and CL HAT, then try the 808 kit.
+      - Accent one snare and lock one hi-hat step to sound different.
       - Make a second pattern and switch between D1 and D2 while it plays.
+
+- title: The BASS voice
+  lead: >-
+    SHRUB has a second instrument hiding inside: a squelchy **303-style bass** that plays from the
+    sequencer, under your main sound.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - tap: "[btn:SEQ]. [knob:SELECT] picks an empty lane."
+        - turn: "Hold [btn:SEQ] and turn [knob:KNOB 2] to [scr:BASS]. The lane turns orange."
+        - press: "Play keys: you hear the bass. Record a line with [btn:REC], or step-input it."
+        - tap: "[btn:EDIT] until [scr:SUB]. Page 3: [scr:BASS CUT], [scr:BASS RES], [scr:BASS ENV], [scr:BASS DCY]."
+        - turn: "Page 2, [knob:KNOB 3] [scr:BASS LVL]: how loud it is."
+      right:
+      - tip:
+          title: SLIDES
+          body: >-
+            Notes that overlap **slide** into each other, like a real 303. Notes with a gap between them
+            hit fresh. Turn [scr:BASS RES] up for the acid squelch.
+      - tip:
+          title: IT'S EXTRA
+          body: >-
+            The BASS voice doesn't use any of the synth's 16 voices or its filter, so your pad keeps all
+            its notes.
+  - mission:
+      title: Bass
+      items:
+      - Make a 1-bar bass line in a BASS lane.
+      - Play it under the pumping chords and a beat.

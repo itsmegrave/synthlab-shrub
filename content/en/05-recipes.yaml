@@ -189,7 +189,9 @@ pages:
       left:
       - tip:
           title: LEVEL UP
-          body: Press [btn:REC] while it plays and record your [scr:CUTOFF] twists. The squelch now moves by itself.
+          body: >-
+            Record your [scr:CUTOFF] twists with [btn:REC]. Or try the built-in **BASS voice** (Part 4):
+            a 303-style bass with its own filter, in a sequencer lane.
       right:
       - mission:
           title: Acid

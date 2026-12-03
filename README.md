@@ -2,11 +2,11 @@
 
 **A hands-on manual for kids (and anyone new to synths) for the M-VAVE FM-1 running the [SHRUB](https://shrub.audio) firmware.**
 
-SHRUB is a stripped-down version of Serum for the FM-1, by Steve Duda (Xfer). This book takes you from installing it to designing your own sounds: presets, oscillators, the filter, envelopes, LFOs, the matrix, macros, the effects rack, scales, one-finger chords, the arp, the motion sequencer and the drum machine. It ends with seven **sound recipes** built from INIT (supersaw, wobble bass, pluck, dreamy pad, acid line, pumping chords and an arp machine), six drum beats for the styles Serum is known for (dubstep, future bass, drum & bass, big room, trap, house), a fix-it page and a cheat sheet.
+SHRUB is a stripped-down version of Serum for the FM-1, by Steve Duda (Xfer). This book takes you from installing it to designing your own sounds: presets, oscillators, the filter, envelopes, LFOs, the matrix, macros, the effects rack, scales, one-finger chords, the arp, the motion sequencer, the drum machine and the 303-style BASS voice. It ends with seven **sound recipes** built from INIT (supersaw, wobble bass, pluck, dreamy pad, acid line, pumping chords and an arp machine), six drum beats for the styles Serum is known for (dubstep, future bass, drum & bass, big room, trap, house), a fix-it page and a cheat sheet.
 
 Every page has a drawing of the FM-1 with numbered, colour-coded dots, like a LEGO instruction book.
 
-Written for **SHRUB 1.55**, the version the installer and the site's emulator run (the Operation Guide 1.0 covers 1.54 and doesn't document the drums yet; those pages come from the emulator). See [`SHRUB_VERSION`](SHRUB_VERSION).
+Written for **SHRUB 1.59** (Operation Guide 1.0 for firmware 1.59). See [`SHRUB_VERSION`](SHRUB_VERSION).
 
 > ⚠️ The steps follow the SHRUB Operation Guide, but they have not been checked on a real FM-1 yet, and the recipes' numbers are starting points. If a step doesn't work on yours, please [open an issue](../../issues/new?template=wrong-step.md) with the page number and your SHRUB version.
 
