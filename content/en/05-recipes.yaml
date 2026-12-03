@@ -346,6 +346,7 @@ pages:
         - tap: "[btn:SCL]: [scr:KEY] [scr:G#], [scr:SCALE] [scr:Minor]. The song's key."
         - turn: "Build the **dreamy pad** (a few pages back), but with [scr:ATTACK] short so it hits on the beat."
         - tap: "[btn:SCL] again: [scr:CHORD] to [scr:7TH]. Now [w:5] plays **G#m7** and [w:10] plays **Emaj7**."
+        - tap: "[btn:GLO] twice, [knob:SELECT] to [scr:MIDI IN]: [scr:REC NOTES] to [scr:POLY], so each chord keeps all its notes."
         - tap: "[btn:SEQ]: [knob:ALGORITHM] until the lane is **2** bars. Stop, hold [btn:SEQ] and press [btn:REC] (step input)."
         - turn: "[knob:KNOB 2] [scr:STEP] to a whole bar, [knob:KNOB 3] [scr:GATE] to **100%**."
         - press: "Press [w:5], then [w:10]. Press [btn:REC] to finish."
@@ -362,6 +363,44 @@ pages:
       items:
       - Make the beat at 82 BPM with swing.
       - Write four lines of your own and rap them over it.
+
+- class: rec
+  kicker: BEAT RECIPE · RAP NACIONAL
+  title: VIDA LOKA STYLE, the riff
+  lead: >-
+    Over the two chords, the song's guitar picks a little riff with three notes: **B**, **A#** and
+    **C#**. Here it is on the FM-1's keys, one bar long, played twice.
+  blocks:
+  - table:
+      style: mini
+      rows:
+      - ["**Step**", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"]
+      - ["**Key**", "–", "[w:4]", "–", "[w:4]", "[b:3]", "[w:4]", "–", "[b:4]", "[w:4]", "–", "[w:4]", "[b:3]", "[w:4]", "–", "–", "–"]
+      - ["**Note**", "", "B", "", "B", "A#", "B", "", "C#", "B", "", "B", "A#", "B", "", "", ""]
+  - note: "– = a rest: turn [knob:KNOB 1] [scr:CURSOR] one step forward. The rhythm is read from a guitar tab, so check it against the song by ear."
+  - cols:
+      ratio: w60
+      left:
+      - steps:
+          start: 1
+          items:
+          - tap: "[btn:SCL]: [scr:CHORD] to [scr:OFF]. Now each key plays one note (keep [scr:KEY] [scr:G#] [scr:Minor])."
+          - tap: "[btn:SEQ]. Stop, hold [btn:SEQ] and press [btn:REC] (step input)."
+          - turn: "[knob:KNOB 2] [scr:STEP] to [scr:1/16], [knob:KNOB 3] [scr:GATE] to about **50%**."
+          - press: "Go along the table: press the key, or turn [scr:CURSOR] for a rest. Do the 16 steps **twice** (2 bars)."
+          - tap: "[btn:REC] to finish, then [btn:PLAY]: drums, chords and riff together."
+      right:
+      - tip:
+          title: WHY THESE NOTES?
+          body: >-
+            The chord sheet shows the riff on a guitar tuned half a step down, as C, B and D.
+            Down half a step they sound as B, A# and C#. Keep [btn:OCT-] and [btn:OCT+] in the
+            middle: [w:4] is the B just below the middle C.
+  - mission:
+      title: The riff
+      items:
+      - Step-input the riff and play it with the chords and drums.
+      - Try another wavetable on OSC A: chords and riff change together, it's one sound.
 
 - kicker: FINAL MISSION
   title: Design your own sound
