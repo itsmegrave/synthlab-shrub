@@ -122,4 +122,4 @@ When the English book changes, translations need the same change. Run the checke
 
 ## Releases
 
-Pushing a tag like `v1.1` makes GitHub Actions build the PDF and attach it to a release. Every pull request also builds the book, so a broken YAML file fails the check.
+Publishing a release (on GitHub, or by pushing any tag) makes GitHub Actions build the PDF and attach it to that release. To add the PDF to an existing release, run the "Build the book" workflow from the Actions tab with its tag. Every pull request also builds the book, so a broken YAML file fails the check.
