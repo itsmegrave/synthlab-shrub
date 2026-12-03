@@ -2,7 +2,7 @@
 
 **A hands-on manual for kids (and anyone new to synths) for the M-VAVE FM-1 running the [SHRUB](https://shrub.audio) firmware.**
 
-SHRUB is a stripped-down version of Serum for the FM-1, by Steve Duda (Xfer). This book takes you from installing it to designing your own sounds: presets, oscillators, the filter, envelopes, LFOs, the matrix, macros, the effects rack, scales, one-finger chords, the arp, the motion sequencer and the drum machine. It ends with seven **sound recipes** built from INIT (supersaw, wobble bass, pluck, dreamy pad, acid line, pumping chords and an arp machine), three drum patterns, a fix-it page and a cheat sheet.
+SHRUB is a stripped-down version of Serum for the FM-1, by Steve Duda (Xfer). This book takes you from installing it to designing your own sounds: presets, oscillators, the filter, envelopes, LFOs, the matrix, macros, the effects rack, scales, one-finger chords, the arp, the motion sequencer and the drum machine. It ends with seven **sound recipes** built from INIT (supersaw, wobble bass, pluck, dreamy pad, acid line, pumping chords and an arp machine), six drum beats for the styles Serum is known for (dubstep, future bass, drum & bass, big room, trap, house), a fix-it page and a cheat sheet.
 
 Every page has a drawing of the FM-1 with numbered, colour-coded dots, like a LEGO instruction book.
 

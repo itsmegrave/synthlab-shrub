@@ -245,43 +245,82 @@ pages:
           - Turn CHANCE down a little so some steps skip.
 
 - class: rec
-  kicker: BEAT RECIPES
-  title: Drum patterns
+  kicker: BEAT RECIPES · BASS MUSIC
+  title: Serum styles, part 1
   lead: >-
-    Open the drums ([btn:SEQ] + [btn:HOME]), pick each drum with its black key, then press the
-    white keys shown in the squares. [btn:PLAY]!
+    The styles where Serum's sound lives. Open the drums ([btn:SEQ] + [btn:HOME]), pick each drum with
+    its black key, press the white keys in the squares, then set the tempo and press [btn:PLAY].
   blocks:
   - minirec:
-      title: HOUSE
-      bpm: 124
+      title: DUBSTEP
+      bpm: 140
       kit: D1
+      rows:
+      - [KICK 1, [1, 11]]
+      - [SNARE 1, [9]]
+      - [CLAP, [9]]
+      - [CL HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+      note: "Half-time: one big snare in the middle of the bar. Add the **wobble bass**."
+  - minirec:
+      title: FUTURE BASS
+      bpm: 150
+      kit: D2
+      rows:
+      - [KICK 1, [1, 4, 11]]
+      - [CLAP, [9]]
+      - [CL HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+      - [OP HAT, [15]]
+      note: "Also half-time, but bouncier. Add the **supersaw** with chord mode and **PUMP**."
+  - minirec:
+      title: DRUM & BASS
+      bpm: 174
+      kit: D3
+      rows:
+      - [KICK 1, [1, 11]]
+      - [SNARE 1, [5, 13]]
+      - [CL HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+      - [SNARE 2, [16]]
+      note: "The two-step: BOOM - CRACK - - BOOM - CRACK. SNARE 2 on 16 is a little extra hit that pushes the loop round."
+
+- class: rec
+  kicker: BEAT RECIPES · DANCEFLOOR
+  title: Serum styles, part 2
+  lead: >-
+    Four-on-the-floor and trap. Same method: pick the drum, press the white keys, [btn:PLAY].
+  blocks:
+  - minirec:
+      title: BIG ROOM
+      bpm: 128
+      kit: D4
       rows:
       - [KICK 1, [1, 5, 9, 13]]
       - [CLAP, [5, 13]]
-      - [CL HAT, [3, 7, 11, 15]]
-      - [OP HAT, [16]]
-  - minirec:
-      title: BREAKBEAT
-      bpm: 132
-      kit: D2
-      rows:
-      - [KICK 1, [1, 8, 11]]
-      - [SNARE 1, [5, 13]]
-      - [CL HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+      - [OP HAT, [3, 7, 11, 15]]
+      note: "The festival beat. Add the **supersaw** lead and turn **PUMP** on so it ducks under the kick."
   - minirec:
       title: TRAP
       bpm: 140
-      kit: D3
+      kit: D5
       rows:
       - [KICK 2, [1, 7, 11]]
       - [CLAP, [9]]
       - [CL HAT, [1, 3, 5, 7, 9, 11, 13, 14, 15, 16]]
       note: "Hold [btn:SEQ] and turn [scr:SWING] up a little for the hats. Hold step 16 and turn [scr:TUNE] up: a lifted last hat."
+  - minirec:
+      title: HOUSE
+      bpm: 124
+      kit: D6
+      rows:
+      - [KICK 1, [1, 5, 9, 13]]
+      - [CLAP, [5, 13]]
+      - [CL HAT, [3, 7, 11, 15]]
+      - [COWBELL, [4, 12]]
+      note: "Add the **pluck** or the **acid line** on top."
   - tip:
-      title: DRUMS + SYNTH
+      title: ONE PLAY FOR EVERYTHING
       body: >-
-        Play the **pumping chords** or the **acid line** over a beat. Press [btn:PLAY] once and the
-        drums and the sequencer start together.
+        Each beat lives on its own pattern (D1 to D6). Hold [btn:SEQ] and press a top key to jump between
+        them: one press of [btn:PLAY] runs the drums and the sequencer together.
 
 - kicker: FINAL MISSION
   title: Design your own sound
