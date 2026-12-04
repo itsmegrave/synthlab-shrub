@@ -46,7 +46,7 @@ def report(old, new, book_version):
     lines.append(f'- Firmware in the guide: **{nv}**' + (f' (was {version(old)})' if old and version(old) != nv else ''))
     lines.append(f'- This book is written for: **{book_version}**\n')
     if old is None:
-        lines.append('No earlier copy of the guide was cached, so only the version is compared this time.')
+        lines.append('No earlier copy of the guide was cached, so only the version is compared this time.\n')
     else:
         a, b = sections(old), sections(new)
         added = [s for s in b if s not in a]
@@ -62,7 +62,7 @@ def report(old, new, book_version):
                 lines.append(f'**{title}:**\n' + '\n'.join(f'- {s}' for s in items) + '\n')
         if edited:
             lines.append('**Edited sections** (changed lines):\n' + '\n'.join(f'- {s} ({n})' for s, n in edited) + '\n')
-    lines.append('Next: read those sections in the guide, update `content/en/*.yaml` and `SHRUB_VERSION` '
+    lines.append(('Next: read the guide' if old is None else 'Next: read those sections in the guide') + ', update `content/en/*.yaml` and `SHRUB_VERSION` '
                  '(see CONTRIBUTING, "When SHRUB releases a new version"), then close this issue.')
     return '\n'.join(lines) + '\n'
 
