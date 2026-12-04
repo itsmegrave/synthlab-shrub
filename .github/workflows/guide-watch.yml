@@ -1,0 +1,53 @@
+name: Watch the SHRUB guide
+
+# Once a day, compare shrub.audio/guide with the last copy and with SHRUB_VERSION.
+# On a change, open an issue (or comment on the open one) naming the version and the
+# sections that changed. The guide copy lives only in the Actions cache, never in the repo.
+on:
+  schedule:
+    - cron: '23 10 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the last copy of the guide
+        uses: actions/cache/restore@v4
+        with:
+          path: .guide-cache
+          key: shrub-guide-${{ github.run_id }}
+          restore-keys: shrub-guide-
+      - name: Compare
+        id: check
+        run: |
+          python tools/check_guide.py --self-test
+          result=$(python tools/check_guide.py --previous .guide-cache/guide.txt --save .guide-cache/guide.txt --report report.md)
+          echo "$result"
+          echo "result=$result" >> "$GITHUB_OUTPUT"
+      - name: Open or update the issue
+        if: steps.check.outputs.result == 'CHANGED'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create guide-update --color FBCA04 --description "The SHRUB guide changed" --force
+          open=$(gh issue list --label guide-update --state open --json number --jq '.[0].number')
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body-file report.md
+          else
+            gh issue create --title "The SHRUB guide changed: check the book" --label guide-update --body-file report.md
+          fi
+      - name: Save this copy of the guide
+        if: always() && steps.check.outcome == 'success'
+        uses: actions/cache/save@v4
+        with:
+          path: .guide-cache
+          key: shrub-guide-${{ github.run_id }}

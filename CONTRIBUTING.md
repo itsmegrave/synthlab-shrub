@@ -120,6 +120,8 @@ When the English book changes, translations need the same change. Run the checke
 3. Run `python tools/fetch_assets.py` to get the current screens from shrub.audio, and check them in `assets/shrub/`. If the site renames an image, update the list in `fetch_assets.py`.
 4. Update `version=` in `SHRUB_VERSION` and the version mentioned on the cover and grown-ups page.
 
+A daily workflow (`.github/workflows/guide-watch.yml`, also runnable from the Actions tab) compares shrub.audio/guide with the last copy it saw and opens a `guide-update` issue naming the firmware version and the sections that changed. Use that issue as the starting point.
+
 ## Releases
 
 Publishing a release (on GitHub, or by pushing any tag) makes GitHub Actions build the PDF and attach it to that release. To add the PDF to an existing release, run the "Build the book" workflow from the Actions tab with its tag. Every pull request also builds the book, so a broken YAML file fails the check.
